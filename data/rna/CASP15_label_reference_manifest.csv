@@ -1,0 +1,24 @@
+target,reference,status,reason
+R1107,R1107,include,Exact target-reference ID; reference-specific label
+R1108,R1108,include,Exact target-reference ID; reference-specific label
+R1116,R1116,include,Exact target-reference ID; reference-specific label
+R1117,R1117,include,Exact target-reference ID; reference-specific label
+R1126,R1126,include,Exact target-reference ID; reference-specific label
+R1128,R1128,include,Exact target-reference ID; reference-specific label
+R1136,R1136v1,include,Keep native conformer v1 as separate reference-specific labels; do not choose by score
+R1136,R1136v2,include,Keep native conformer v2 as separate reference-specific labels; do not choose by score
+R1138,R1138v1_structure_23v1_6hbc_young,include,Keep young-state native as separate reference-specific labels; no conformer collapse
+R1138,R1138v2_structure_23v2_6hbc_mature,include,Keep mature-state native as separate reference-specific labels; no conformer collapse
+R1149,R1149_0,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_1,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_2,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_3,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_4,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_5,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_6,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_7,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_8,include,Keep each deposited native reference separate; no quality-selected reference
+R1149,R1149_9,include,Keep each deposited native reference separate; no quality-selected reference
+R1156,R1156,include,Exact target-reference ID; reference-specific label
+R1189,R1189,include,Exact target-reference ID; reference-specific label
+R1190,R1190,include,Exact target-reference ID; reference-specific label

@@ -1,0 +1,17 @@
+task,variant,n_targets,n_models,rho_global_pooled,rho_global_mean_target_abs,rho_global_mean_target_signed,auc_lddt75,mean_top1_lddt,top5_success_pct,top10_success_pct
+CASP16_42,CS-PPH (full),42,6680,0.834,0.7015,0.7015,0.9078,59.39,11.9,38.1
+CASP16_42,CS-PPH (no C4' consensus),42,6680,0.5499,0.5624,0.5624,0.7392,57.57,9.5,21.4
+CASP16_42,Topo+distance_graph_Alone,42,6680,0.1424,0.1664,0.0302,0.5504,50.86,7.1,9.5
+CASP16_42,Topo+vietoris_rips_Alone,42,6680,0.1947,0.1956,0.1111,0.5642,51.98,4.8,19.0
+CASP16_42,Topo+cech_Alone,42,6680,0.2327,0.2031,0.1077,0.6078,46.44,4.8,16.7
+CASP16_42,Topo+dowker_Alone,42,6680,0.42,0.2917,0.2697,0.6745,54.68,21.4,35.7
+CASP16_42,Topo+radial_lower_star_Alone,42,6680,0.1953,0.2395,0.2035,0.6125,57.02,16.7,33.3
+CASP16_42,Topo+ordinary_glmy_Alone,42,6680,0.2198,0.2186,0.1924,0.6295,57.21,14.3,33.3
+CASP15_12,CS-PPH (full),12,1623,0.8621,0.7822,0.7822,0.9681,68.97,50.0,75.0
+CASP15_12,CS-PPH (no C4' consensus),12,1623,0.6736,0.6158,0.6158,0.8545,64.82,41.7,58.3
+CASP15_12,Topo+distance_graph_Alone,12,1623,0.2275,0.3301,0.3118,0.4725,56.91,25.0,25.0
+CASP15_12,Topo+vietoris_rips_Alone,12,1623,0.2328,0.3803,0.3196,0.4955,47.64,0.0,41.7
+CASP15_12,Topo+cech_Alone,12,1623,0.3576,0.3991,0.3991,0.6001,51.59,8.3,33.3
+CASP15_12,Topo+dowker_Alone,12,1623,0.454,0.4612,0.4484,0.5828,53.9,33.3,66.7
+CASP15_12,Topo+radial_lower_star_Alone,12,1623,0.159,0.1312,0.0998,0.6959,60.34,33.3,33.3
+CASP15_12,Topo+ordinary_glmy_Alone,12,1623,0.193,0.2039,0.1777,0.6905,51.4,16.7,66.7

@@ -1,0 +1,4 @@
+cohort,structures,earlier_nearest_neighbor_routine,later_nearest_neighbor_routine,scope_flag_absent,nonzero_selection_truncation,pw_with_infinite_bars,cw_with_infinite_bars
+CASP15_and_CASP16,8303,5034,3269,4428,0,8230,8230
+rsRNASP,1502,650,852,598,0,1415,1415
+Protein_DNA,18800,12242,6558,10687,0,18708,18708

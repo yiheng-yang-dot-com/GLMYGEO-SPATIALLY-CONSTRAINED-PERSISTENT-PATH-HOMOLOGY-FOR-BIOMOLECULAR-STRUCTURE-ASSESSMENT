@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+work/
+public_data/
+.venv/
+.ruff_cache/
+results/docking/inputs/Protein_DNA_ranking_inputs.tar.gz

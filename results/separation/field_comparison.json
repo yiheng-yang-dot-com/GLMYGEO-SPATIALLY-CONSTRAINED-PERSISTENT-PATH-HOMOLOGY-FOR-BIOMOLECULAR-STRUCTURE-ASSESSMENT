@@ -1,0 +1,2394 @@
+[
+  {
+    "structure": "3dRNA-3IVN-3",
+    "directed_edges": 548,
+    "directed_two_paths": 1535,
+    "delayed_local_diamonds": 26,
+    "checked": 12,
+    "globally_distinguished": 11,
+    "examples": [
+      {
+        "paths": [
+          [
+            98,
+            43,
+            97
+          ],
+          [
+            98,
+            44,
+            97
+          ]
+        ],
+        "patch_ids": [
+          43,
+          44,
+          97,
+          98
+        ],
+        "test_scale": 1.0532970917038227,
+        "common_local_fill": 1.2752956213584175,
+        "local_fill_gap": 0.22199852965459477,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 1.2752956213584175
+      },
+      {
+        "paths": [
+          [
+            88,
+            47,
+            53
+          ],
+          [
+            88,
+            48,
+            53
+          ]
+        ],
+        "patch_ids": [
+          47,
+          48,
+          53,
+          88
+        ],
+        "test_scale": 1.4180636341431028,
+        "common_local_fill": 1.631861367189487,
+        "local_fill_gap": 0.21379773304638428,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            93,
+            43,
+            97
+          ],
+          [
+            93,
+            44,
+            97
+          ]
+        ],
+        "patch_ids": [
+          43,
+          44,
+          93,
+          97
+        ],
+        "test_scale": 1.2244337240450638,
+        "common_local_fill": 1.4039748213780883,
+        "local_fill_gap": 0.17954109733302448,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            148,
+            150,
+            147
+          ],
+          [
+            148,
+            151,
+            147
+          ]
+        ],
+        "patch_ids": [
+          147,
+          148,
+          150,
+          151
+        ],
+        "test_scale": 0.773930190461566,
+        "common_local_fill": 0.9232878538316578,
+        "local_fill_gap": 0.14935766337009182,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            204,
+            0,
+            4
+          ],
+          [
+            204,
+            1,
+            4
+          ]
+        ],
+        "patch_ids": [
+          0,
+          1,
+          4,
+          204
+        ],
+        "test_scale": 1.495431471484839,
+        "common_local_fill": 1.6347222843868983,
+        "local_fill_gap": 0.13929081290205936,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            92,
+            47,
+            53
+          ],
+          [
+            92,
+            48,
+            53
+          ]
+        ],
+        "patch_ids": [
+          47,
+          48,
+          53,
+          92
+        ],
+        "test_scale": 2.3415670043125867,
+        "common_local_fill": 2.4722799403135287,
+        "local_fill_gap": 0.13071293600094203,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            182,
+            32,
+            181
+          ],
+          [
+            182,
+            34,
+            181
+          ]
+        ],
+        "patch_ids": [
+          32,
+          34,
+          181,
+          182
+        ],
+        "test_scale": 2.8128181184571375,
+        "common_local_fill": 2.9311993860096344,
+        "local_fill_gap": 0.1183812675524969,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            208,
+            0,
+            4
+          ],
+          [
+            208,
+            1,
+            4
+          ]
+        ],
+        "patch_ids": [
+          0,
+          1,
+          4,
+          208
+        ],
+        "test_scale": 1.1124356074275286,
+        "common_local_fill": 1.2260458938800802,
+        "local_fill_gap": 0.11361028645255167,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            148,
+            149,
+            147
+          ],
+          [
+            148,
+            150,
+            147
+          ]
+        ],
+        "patch_ids": [
+          147,
+          148,
+          149,
+          150
+        ],
+        "test_scale": 0.8141115548372236,
+        "common_local_fill": 0.9232878538316578,
+        "local_fill_gap": 0.10917629899443415,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            152,
+            149,
+            147
+          ],
+          [
+            152,
+            150,
+            147
+          ]
+        ],
+        "patch_ids": [
+          147,
+          149,
+          150,
+          152
+        ],
+        "test_scale": 0.8364039535546949,
+        "common_local_fill": 0.9232878538316578,
+        "local_fill_gap": 0.08688390027696291,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            152,
+            150,
+            147
+          ],
+          [
+            152,
+            151,
+            147
+          ]
+        ],
+        "patch_ids": [
+          147,
+          150,
+          151,
+          152
+        ],
+        "test_scale": 0.8364039535546949,
+        "common_local_fill": 0.9232878538316578,
+        "local_fill_gap": 0.08688390027696291,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            204,
+            0,
+            3
+          ],
+          [
+            204,
+            1,
+            3
+          ]
+        ],
+        "patch_ids": [
+          0,
+          1,
+          3,
+          204
+        ],
+        "test_scale": 1.6386290285170975,
+        "common_local_fill": 1.7213849139138844,
+        "local_fill_gap": 0.08275588539678691,
+        "common_cycle_nonboundary": true
+      }
+    ]
+  },
+  {
+    "structure": "3dRNA-3L0U-10",
+    "directed_edges": 472,
+    "directed_two_paths": 1224,
+    "delayed_local_diamonds": 41,
+    "checked": 12,
+    "globally_distinguished": 6,
+    "examples": [
+      {
+        "paths": [
+          [
+            109,
+            112,
+            108
+          ],
+          [
+            109,
+            113,
+            108
+          ]
+        ],
+        "patch_ids": [
+          108,
+          109,
+          112,
+          113
+        ],
+        "test_scale": 0.9843006873113411,
+        "common_local_fill": 1.4071888934574202,
+        "local_fill_gap": 0.422888206146079,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 1.4071888934574202
+      },
+      {
+        "paths": [
+          [
+            59,
+            17,
+            38
+          ],
+          [
+            59,
+            18,
+            38
+          ]
+        ],
+        "patch_ids": [
+          17,
+          18,
+          38,
+          59
+        ],
+        "test_scale": 2.2062369683603533,
+        "common_local_fill": 2.4636000462178984,
+        "local_fill_gap": 0.2573630778575451,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            129,
+            20,
+            124
+          ],
+          [
+            129,
+            21,
+            124
+          ]
+        ],
+        "patch_ids": [
+          20,
+          21,
+          124,
+          129
+        ],
+        "test_scale": 2.5785830336244864,
+        "common_local_fill": 2.7953345919864088,
+        "local_fill_gap": 0.2167515583619224,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            130,
+            20,
+            124
+          ],
+          [
+            130,
+            21,
+            124
+          ]
+        ],
+        "patch_ids": [
+          20,
+          21,
+          124,
+          130
+        ],
+        "test_scale": 2.6029284730654303,
+        "common_local_fill": 2.7953345919864088,
+        "local_fill_gap": 0.19240611892097848,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            21,
+            123,
+            23
+          ],
+          [
+            21,
+            124,
+            23
+          ]
+        ],
+        "patch_ids": [
+          21,
+          23,
+          123,
+          124
+        ],
+        "test_scale": 3.0161106814786534,
+        "common_local_fill": 3.195562801676042,
+        "local_fill_gap": 0.17945212019738843,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            20,
+            123,
+            23
+          ],
+          [
+            20,
+            124,
+            23
+          ]
+        ],
+        "patch_ids": [
+          20,
+          23,
+          123,
+          124
+        ],
+        "test_scale": 3.0166103118830563,
+        "common_local_fill": 3.195562801676042,
+        "local_fill_gap": 0.1789524897929855,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            22,
+            129,
+            20
+          ],
+          [
+            22,
+            130,
+            20
+          ]
+        ],
+        "patch_ids": [
+          20,
+          22,
+          129,
+          130
+        ],
+        "test_scale": 1.8748006322664341,
+        "common_local_fill": 2.0503078109055277,
+        "local_fill_gap": 0.1755071786390936,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            60,
+            29,
+            66
+          ],
+          [
+            60,
+            30,
+            66
+          ]
+        ],
+        "patch_ids": [
+          29,
+          30,
+          60,
+          66
+        ],
+        "test_scale": 2.5483294526615268,
+        "common_local_fill": 2.7003413445664073,
+        "local_fill_gap": 0.15201189190488051,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            20,
+            123,
+            24
+          ],
+          [
+            20,
+            124,
+            24
+          ]
+        ],
+        "patch_ids": [
+          20,
+          24,
+          123,
+          124
+        ],
+        "test_scale": 3.443772697711349,
+        "common_local_fill": 3.5941845227033458,
+        "local_fill_gap": 0.15041182499199657,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            21,
+            123,
+            24
+          ],
+          [
+            21,
+            124,
+            24
+          ]
+        ],
+        "patch_ids": [
+          21,
+          24,
+          123,
+          124
+        ],
+        "test_scale": 3.443772697711349,
+        "common_local_fill": 3.5941845227033458,
+        "local_fill_gap": 0.15041182499199657,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            109,
+            112,
+            106
+          ],
+          [
+            109,
+            113,
+            106
+          ]
+        ],
+        "patch_ids": [
+          106,
+          109,
+          112,
+          113
+        ],
+        "test_scale": 1.5747237520059445,
+        "common_local_fill": 1.702855563379288,
+        "local_fill_gap": 0.1281318113733434,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            114,
+            112,
+            106
+          ],
+          [
+            114,
+            113,
+            106
+          ]
+        ],
+        "patch_ids": [
+          106,
+          112,
+          113,
+          114
+        ],
+        "test_scale": 1.5747237520059445,
+        "common_local_fill": 1.702855563379288,
+        "local_fill_gap": 0.1281318113733434,
+        "common_cycle_nonboundary": true
+      }
+    ]
+  },
+  {
+    "structure": "3dRNA-3RKF-2",
+    "directed_edges": 533,
+    "directed_two_paths": 1548,
+    "delayed_local_diamonds": 33,
+    "checked": 12,
+    "globally_distinguished": 7,
+    "examples": [
+      {
+        "paths": [
+          [
+            85,
+            35,
+            88
+          ],
+          [
+            85,
+            36,
+            88
+          ]
+        ],
+        "patch_ids": [
+          35,
+          36,
+          85,
+          88
+        ],
+        "test_scale": 1.2982779866984175,
+        "common_local_fill": 1.5386172486412424,
+        "local_fill_gap": 0.24033926194282484,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            43,
+            80,
+            42
+          ],
+          [
+            43,
+            82,
+            42
+          ]
+        ],
+        "patch_ids": [
+          42,
+          43,
+          80,
+          82
+        ],
+        "test_scale": 1.62068512073683,
+        "common_local_fill": 1.801662811031841,
+        "local_fill_gap": 0.18097769029501087,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 1.801662811031841
+      },
+      {
+        "paths": [
+          [
+            89,
+            35,
+            88
+          ],
+          [
+            89,
+            36,
+            88
+          ]
+        ],
+        "patch_ids": [
+          35,
+          36,
+          88,
+          89
+        ],
+        "test_scale": 1.0064994533053764,
+        "common_local_fill": 1.17474073557248,
+        "local_fill_gap": 0.16824128226710355,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            32,
+            113,
+            110
+          ],
+          [
+            32,
+            114,
+            110
+          ]
+        ],
+        "patch_ids": [
+          32,
+          110,
+          113,
+          114
+        ],
+        "test_scale": 2.5992750049118207,
+        "common_local_fill": 2.7599478379054996,
+        "local_fill_gap": 0.16067283299367885,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            32,
+            113,
+            109
+          ],
+          [
+            32,
+            114,
+            109
+          ]
+        ],
+        "patch_ids": [
+          32,
+          109,
+          113,
+          114
+        ],
+        "test_scale": 2.3482025831616644,
+        "common_local_fill": 2.4716027557258595,
+        "local_fill_gap": 0.12340017256419511,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            142,
+            55,
+            54
+          ],
+          [
+            142,
+            56,
+            54
+          ]
+        ],
+        "patch_ids": [
+          54,
+          55,
+          56,
+          142
+        ],
+        "test_scale": 2.8985672918056125,
+        "common_local_fill": 3.017851919015916,
+        "local_fill_gap": 0.11928462721030364,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            27,
+            166,
+            29
+          ],
+          [
+            27,
+            167,
+            29
+          ]
+        ],
+        "patch_ids": [
+          27,
+          29,
+          166,
+          167
+        ],
+        "test_scale": 1.9534099081734386,
+        "common_local_fill": 2.0725055789627707,
+        "local_fill_gap": 0.11909567078933203,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            118,
+            166,
+            27
+          ],
+          [
+            118,
+            167,
+            27
+          ]
+        ],
+        "patch_ids": [
+          27,
+          118,
+          166,
+          167
+        ],
+        "test_scale": 1.7483644329334858,
+        "common_local_fill": 1.849846618676917,
+        "local_fill_gap": 0.10148218574343115,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            167,
+            27,
+            168
+          ],
+          [
+            167,
+            28,
+            168
+          ]
+        ],
+        "patch_ids": [
+          27,
+          28,
+          167,
+          168
+        ],
+        "test_scale": 1.5966274002781742,
+        "common_local_fill": 1.6716336991519978,
+        "local_fill_gap": 0.0750062988738236,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            149,
+            147,
+            145
+          ],
+          [
+            149,
+            148,
+            145
+          ]
+        ],
+        "patch_ids": [
+          145,
+          147,
+          148,
+          149
+        ],
+        "test_scale": 1.2983858902615404,
+        "common_local_fill": 1.3712096603556414,
+        "local_fill_gap": 0.07282377009410101,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            47,
+            72,
+            50
+          ],
+          [
+            47,
+            73,
+            50
+          ]
+        ],
+        "patch_ids": [
+          47,
+          50,
+          72,
+          73
+        ],
+        "test_scale": 1.9496888973130078,
+        "common_local_fill": 2.0190369618836854,
+        "local_fill_gap": 0.06934806457067766,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            149,
+            147,
+            143
+          ],
+          [
+            149,
+            148,
+            143
+          ]
+        ],
+        "patch_ids": [
+          143,
+          147,
+          148,
+          149
+        ],
+        "test_scale": 2.329651576562866,
+        "common_local_fill": 2.395516529113088,
+        "local_fill_gap": 0.06586495255022218,
+        "common_cycle_nonboundary": false
+      }
+    ]
+  },
+  {
+    "structure": "FARFAR2-5SWD-S_000001_091_0001",
+    "directed_edges": 679,
+    "directed_two_paths": 2256,
+    "delayed_local_diamonds": 74,
+    "checked": 12,
+    "globally_distinguished": 8,
+    "examples": [
+      {
+        "paths": [
+          [
+            88,
+            63,
+            62
+          ],
+          [
+            88,
+            64,
+            62
+          ]
+        ],
+        "patch_ids": [
+          62,
+          63,
+          64,
+          88
+        ],
+        "test_scale": 2.2348614061025405,
+        "common_local_fill": 2.464617504688179,
+        "local_fill_gap": 0.2297560985856384,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 2.2392912735174075
+      },
+      {
+        "paths": [
+          [
+            10,
+            8,
+            11
+          ],
+          [
+            10,
+            9,
+            11
+          ]
+        ],
+        "patch_ids": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "test_scale": 0.6406544221825563,
+        "common_local_fill": 0.8136655315994518,
+        "local_fill_gap": 0.17301110941689546,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            111,
+            45,
+            43
+          ],
+          [
+            111,
+            46,
+            43
+          ]
+        ],
+        "patch_ids": [
+          43,
+          45,
+          46,
+          111
+        ],
+        "test_scale": 1.5690547048155008,
+        "common_local_fill": 1.724401896071394,
+        "local_fill_gap": 0.15534719125589325,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            107,
+            45,
+            41
+          ],
+          [
+            107,
+            46,
+            41
+          ]
+        ],
+        "patch_ids": [
+          41,
+          45,
+          46,
+          107
+        ],
+        "test_scale": 1.5238147316786381,
+        "common_local_fill": 1.655257096413201,
+        "local_fill_gap": 0.13144236473456283,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            156,
+            183,
+            155
+          ],
+          [
+            156,
+            184,
+            155
+          ]
+        ],
+        "patch_ids": [
+          155,
+          156,
+          183,
+          184
+        ],
+        "test_scale": 1.7491226678172849,
+        "common_local_fill": 1.8702800466733396,
+        "local_fill_gap": 0.12115737885605471,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            93,
+            63,
+            61
+          ],
+          [
+            93,
+            64,
+            61
+          ]
+        ],
+        "patch_ids": [
+          61,
+          63,
+          64,
+          93
+        ],
+        "test_scale": 1.7437605375157392,
+        "common_local_fill": 1.8642377763942077,
+        "local_fill_gap": 0.1204772388784685,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            150,
+            189,
+            149
+          ],
+          [
+            150,
+            190,
+            149
+          ]
+        ],
+        "patch_ids": [
+          149,
+          150,
+          189,
+          190
+        ],
+        "test_scale": 1.101407442700644,
+        "common_local_fill": 1.1875972628043643,
+        "local_fill_gap": 0.08618982010372034,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            197,
+            37,
+            195
+          ],
+          [
+            197,
+            39,
+            195
+          ]
+        ],
+        "patch_ids": [
+          37,
+          39,
+          195,
+          197
+        ],
+        "test_scale": 3.0689901581337553,
+        "common_local_fill": 3.150492217446663,
+        "local_fill_gap": 0.08150205931290788,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            4,
+            8,
+            13
+          ],
+          [
+            4,
+            9,
+            13
+          ]
+        ],
+        "patch_ids": [
+          4,
+          8,
+          9,
+          13
+        ],
+        "test_scale": 3.2055610678059443,
+        "common_local_fill": 3.285001039094695,
+        "local_fill_gap": 0.07943997128875058,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            93,
+            63,
+            62
+          ],
+          [
+            93,
+            64,
+            62
+          ]
+        ],
+        "patch_ids": [
+          62,
+          63,
+          64,
+          93
+        ],
+        "test_scale": 2.201895481075864,
+        "common_local_fill": 2.28128157987876,
+        "local_fill_gap": 0.07938609880289604,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            67,
+            89,
+            69
+          ],
+          [
+            67,
+            90,
+            69
+          ]
+        ],
+        "patch_ids": [
+          67,
+          69,
+          89,
+          90
+        ],
+        "test_scale": 1.2550158847487052,
+        "common_local_fill": 1.317459512800373,
+        "local_fill_gap": 0.06244362805166781,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            67,
+            90,
+            69
+          ],
+          [
+            67,
+            91,
+            69
+          ]
+        ],
+        "patch_ids": [
+          67,
+          69,
+          90,
+          91
+        ],
+        "test_scale": 1.2550158847487052,
+        "common_local_fill": 1.317459512800373,
+        "local_fill_gap": 0.06244362805166781,
+        "common_cycle_nonboundary": true
+      }
+    ]
+  },
+  {
+    "structure": "SimRNA-3IVN-5",
+    "directed_edges": 565,
+    "directed_two_paths": 1632,
+    "delayed_local_diamonds": 38,
+    "checked": 12,
+    "globally_distinguished": 1,
+    "examples": [
+      {
+        "paths": [
+          [
+            50,
+            48,
+            46
+          ],
+          [
+            50,
+            49,
+            46
+          ]
+        ],
+        "patch_ids": [
+          46,
+          48,
+          49,
+          50
+        ],
+        "test_scale": 1.7831594364682033,
+        "common_local_fill": 2.055397161871651,
+        "local_fill_gap": 0.2722377254034476,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            80,
+            48,
+            46
+          ],
+          [
+            80,
+            49,
+            46
+          ]
+        ],
+        "patch_ids": [
+          46,
+          48,
+          49,
+          80
+        ],
+        "test_scale": 1.8102467845766619,
+        "common_local_fill": 2.055397161871651,
+        "local_fill_gap": 0.245150377294989,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            14,
+            22,
+            19
+          ],
+          [
+            14,
+            23,
+            19
+          ]
+        ],
+        "patch_ids": [
+          14,
+          19,
+          22,
+          23
+        ],
+        "test_scale": 1.7261461593017493,
+        "common_local_fill": 1.8558736719729583,
+        "local_fill_gap": 0.12972751267120897,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            50,
+            48,
+            47
+          ],
+          [
+            50,
+            49,
+            47
+          ]
+        ],
+        "patch_ids": [
+          47,
+          48,
+          49,
+          50
+        ],
+        "test_scale": 2.288931315385165,
+        "common_local_fill": 2.406856765867694,
+        "local_fill_gap": 0.11792545048252911,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            80,
+            48,
+            47
+          ],
+          [
+            80,
+            49,
+            47
+          ]
+        ],
+        "patch_ids": [
+          47,
+          48,
+          49,
+          80
+        ],
+        "test_scale": 2.288931315385165,
+        "common_local_fill": 2.406856765867694,
+        "local_fill_gap": 0.11792545048252911,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            150,
+            155,
+            157
+          ],
+          [
+            150,
+            156,
+            157
+          ]
+        ],
+        "patch_ids": [
+          150,
+          155,
+          156,
+          157
+        ],
+        "test_scale": 2.5094506333539144,
+        "common_local_fill": 2.626755020198425,
+        "local_fill_gap": 0.1173043868445105,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 2.5123115984393607
+      },
+      {
+        "paths": [
+          [
+            187,
+            19,
+            191
+          ],
+          [
+            187,
+            20,
+            191
+          ]
+        ],
+        "patch_ids": [
+          19,
+          20,
+          187,
+          191
+        ],
+        "test_scale": 1.8765775836092191,
+        "common_local_fill": 1.9892869836315812,
+        "local_fill_gap": 0.11270940002236207,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            188,
+            22,
+            20
+          ],
+          [
+            188,
+            23,
+            20
+          ]
+        ],
+        "patch_ids": [
+          20,
+          22,
+          23,
+          188
+        ],
+        "test_scale": 1.902683075057497,
+        "common_local_fill": 2.0103217781022527,
+        "local_fill_gap": 0.10763870304475565,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            157,
+            148,
+            161
+          ],
+          [
+            157,
+            149,
+            161
+          ]
+        ],
+        "patch_ids": [
+          148,
+          149,
+          157,
+          161
+        ],
+        "test_scale": 1.5806048072798464,
+        "common_local_fill": 1.6735197626383391,
+        "local_fill_gap": 0.0929149553584927,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            157,
+            148,
+            163
+          ],
+          [
+            157,
+            149,
+            163
+          ]
+        ],
+        "patch_ids": [
+          148,
+          149,
+          157,
+          163
+        ],
+        "test_scale": 1.5806048072798464,
+        "common_local_fill": 1.6637083768320122,
+        "local_fill_gap": 0.0831035695521658,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            14,
+            22,
+            20
+          ],
+          [
+            14,
+            23,
+            20
+          ]
+        ],
+        "patch_ids": [
+          14,
+          20,
+          22,
+          23
+        ],
+        "test_scale": 1.7261461593017493,
+        "common_local_fill": 1.8021795638103002,
+        "local_fill_gap": 0.0760334045085509,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            7,
+            198,
+            10
+          ],
+          [
+            7,
+            199,
+            10
+          ]
+        ],
+        "patch_ids": [
+          7,
+          10,
+          198,
+          199
+        ],
+        "test_scale": 1.4122084075837096,
+        "common_local_fill": 1.4809269108428633,
+        "local_fill_gap": 0.06871850325915374,
+        "common_cycle_nonboundary": false
+      }
+    ]
+  },
+  {
+    "structure": "SimRNA-3L0U-2",
+    "directed_edges": 555,
+    "directed_two_paths": 1562,
+    "delayed_local_diamonds": 27,
+    "checked": 12,
+    "globally_distinguished": 6,
+    "examples": [
+      {
+        "paths": [
+          [
+            19,
+            17,
+            15
+          ],
+          [
+            19,
+            18,
+            15
+          ]
+        ],
+        "patch_ids": [
+          15,
+          17,
+          18,
+          19
+        ],
+        "test_scale": 1.829537077776833,
+        "common_local_fill": 2.1896984891276206,
+        "local_fill_gap": 0.3601614113507876,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            19,
+            17,
+            16
+          ],
+          [
+            19,
+            18,
+            16
+          ]
+        ],
+        "patch_ids": [
+          16,
+          17,
+          18,
+          19
+        ],
+        "test_scale": 1.838071459548049,
+        "common_local_fill": 2.1618723203501213,
+        "local_fill_gap": 0.3238008608020724,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 2.0255983722875626
+      },
+      {
+        "paths": [
+          [
+            193,
+            17,
+            15
+          ],
+          [
+            193,
+            18,
+            15
+          ]
+        ],
+        "patch_ids": [
+          15,
+          17,
+          18,
+          193
+        ],
+        "test_scale": 1.986636102678064,
+        "common_local_fill": 2.1896984891276206,
+        "local_fill_gap": 0.20306238644955665,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            193,
+            17,
+            16
+          ],
+          [
+            193,
+            18,
+            16
+          ]
+        ],
+        "patch_ids": [
+          16,
+          17,
+          18,
+          193
+        ],
+        "test_scale": 1.986636102678064,
+        "common_local_fill": 2.1618723203501213,
+        "local_fill_gap": 0.17523621767205744,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            39,
+            59,
+            40
+          ],
+          [
+            39,
+            60,
+            40
+          ]
+        ],
+        "patch_ids": [
+          39,
+          40,
+          59,
+          60
+        ],
+        "test_scale": 1.4741532264069441,
+        "common_local_fill": 1.6250132093432101,
+        "local_fill_gap": 0.150859982936266,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            44,
+            50,
+            53
+          ],
+          [
+            44,
+            51,
+            53
+          ]
+        ],
+        "patch_ids": [
+          44,
+          50,
+          51,
+          53
+        ],
+        "test_scale": 2.505517221655563,
+        "common_local_fill": 2.562549214642557,
+        "local_fill_gap": 0.057031992986993796,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            44,
+            51,
+            53
+          ],
+          [
+            44,
+            52,
+            53
+          ]
+        ],
+        "patch_ids": [
+          44,
+          51,
+          52,
+          53
+        ],
+        "test_scale": 2.505517221655563,
+        "common_local_fill": 2.562549214642557,
+        "local_fill_gap": 0.057031992986993796,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            185,
+            148,
+            184
+          ],
+          [
+            185,
+            150,
+            184
+          ]
+        ],
+        "patch_ids": [
+          148,
+          150,
+          184,
+          185
+        ],
+        "test_scale": 1.867755542145892,
+        "common_local_fill": 1.9166125805130434,
+        "local_fill_gap": 0.048857038367151384,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            39,
+            59,
+            42
+          ],
+          [
+            39,
+            60,
+            42
+          ]
+        ],
+        "patch_ids": [
+          39,
+          42,
+          59,
+          60
+        ],
+        "test_scale": 1.1420006467899373,
+        "common_local_fill": 1.1691591181220404,
+        "local_fill_gap": 0.02715847133210314,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            164,
+            166,
+            170
+          ],
+          [
+            164,
+            167,
+            170
+          ]
+        ],
+        "patch_ids": [
+          164,
+          166,
+          167,
+          170
+        ],
+        "test_scale": 0.9983047236972454,
+        "common_local_fill": 1.0242693101666334,
+        "local_fill_gap": 0.02596458646938793,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            147,
+            182,
+            151
+          ],
+          [
+            147,
+            183,
+            151
+          ]
+        ],
+        "patch_ids": [
+          147,
+          151,
+          182,
+          183
+        ],
+        "test_scale": 1.4387716534508666,
+        "common_local_fill": 1.4603055779296363,
+        "local_fill_gap": 0.021533924478769784,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            23,
+            17,
+            15
+          ],
+          [
+            23,
+            18,
+            15
+          ]
+        ],
+        "patch_ids": [
+          15,
+          17,
+          18,
+          23
+        ],
+        "test_scale": 3.2071504535594775,
+        "common_local_fill": 3.224299523500888,
+        "local_fill_gap": 0.017149069941410744,
+        "common_cycle_nonboundary": false
+      }
+    ]
+  },
+  {
+    "structure": "SimRNA-3RKF-2",
+    "directed_edges": 538,
+    "directed_two_paths": 1578,
+    "delayed_local_diamonds": 35,
+    "checked": 12,
+    "globally_distinguished": 3,
+    "examples": [
+      {
+        "paths": [
+          [
+            102,
+            18,
+            23
+          ],
+          [
+            102,
+            19,
+            23
+          ]
+        ],
+        "patch_ids": [
+          18,
+          19,
+          23,
+          102
+        ],
+        "test_scale": 2.041492838858648,
+        "common_local_fill": 2.345838274668564,
+        "local_fill_gap": 0.3043454358099158,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            139,
+            142,
+            147
+          ],
+          [
+            139,
+            143,
+            147
+          ]
+        ],
+        "patch_ids": [
+          139,
+          142,
+          143,
+          147
+        ],
+        "test_scale": 1.2236015358676762,
+        "common_local_fill": 1.3795707043458243,
+        "local_fill_gap": 0.15596916847814812,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 1.2237312669738698
+      },
+      {
+        "paths": [
+          [
+            139,
+            142,
+            146
+          ],
+          [
+            139,
+            143,
+            146
+          ]
+        ],
+        "patch_ids": [
+          139,
+          142,
+          143,
+          146
+        ],
+        "test_scale": 1.2237312669738698,
+        "common_local_fill": 1.3795707043458243,
+        "local_fill_gap": 0.1558394373719545,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            48,
+            69,
+            50
+          ],
+          [
+            48,
+            70,
+            50
+          ]
+        ],
+        "patch_ids": [
+          48,
+          50,
+          69,
+          70
+        ],
+        "test_scale": 1.7611831232068276,
+        "common_local_fill": 1.8788925262832203,
+        "local_fill_gap": 0.11770940307639277,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            48,
+            69,
+            51
+          ],
+          [
+            48,
+            70,
+            51
+          ]
+        ],
+        "patch_ids": [
+          48,
+          51,
+          69,
+          70
+        ],
+        "test_scale": 1.5304112717788236,
+        "common_local_fill": 1.6380024487443454,
+        "local_fill_gap": 0.10759117696552178,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            21,
+            18,
+            22
+          ],
+          [
+            21,
+            19,
+            22
+          ]
+        ],
+        "patch_ids": [
+          18,
+          19,
+          21,
+          22
+        ],
+        "test_scale": 0.47414856529459715,
+        "common_local_fill": 0.5590928595416,
+        "local_fill_gap": 0.0849442942470029,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            46,
+            74,
+            45
+          ],
+          [
+            46,
+            75,
+            45
+          ]
+        ],
+        "patch_ids": [
+          45,
+          46,
+          74,
+          75
+        ],
+        "test_scale": 1.8332133468765688,
+        "common_local_fill": 1.91635891938159,
+        "local_fill_gap": 0.08314557250502119,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            25,
+            18,
+            24
+          ],
+          [
+            25,
+            19,
+            24
+          ]
+        ],
+        "patch_ids": [
+          18,
+          19,
+          24,
+          25
+        ],
+        "test_scale": 1.3079190079648293,
+        "common_local_fill": 1.3848889321750233,
+        "local_fill_gap": 0.076969924210194,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            81,
+            36,
+            86
+          ],
+          [
+            81,
+            37,
+            86
+          ]
+        ],
+        "patch_ids": [
+          36,
+          37,
+          81,
+          86
+        ],
+        "test_scale": 2.0648734982687635,
+        "common_local_fill": 2.1369021131608323,
+        "local_fill_gap": 0.0720286148920688,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            102,
+            18,
+            24
+          ],
+          [
+            102,
+            19,
+            24
+          ]
+        ],
+        "patch_ids": [
+          18,
+          19,
+          24,
+          102
+        ],
+        "test_scale": 1.6505803924841438,
+        "common_local_fill": 1.719567093538797,
+        "local_fill_gap": 0.06898670105465321,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            74,
+            46,
+            73
+          ],
+          [
+            74,
+            47,
+            73
+          ]
+        ],
+        "patch_ids": [
+          46,
+          47,
+          73,
+          74
+        ],
+        "test_scale": 1.976940289978352,
+        "common_local_fill": 2.0435158453063127,
+        "local_fill_gap": 0.06657555532796078,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            43,
+            74,
+            46
+          ],
+          [
+            43,
+            75,
+            46
+          ]
+        ],
+        "patch_ids": [
+          43,
+          46,
+          74,
+          75
+        ],
+        "test_scale": 1.8332133468765688,
+        "common_local_fill": 1.8928418934194593,
+        "local_fill_gap": 0.059628546542890515,
+        "common_cycle_nonboundary": false
+      }
+    ]
+  },
+  {
+    "structure": "SimRNA-5SWD-7",
+    "directed_edges": 622,
+    "directed_two_paths": 1948,
+    "delayed_local_diamonds": 29,
+    "checked": 12,
+    "globally_distinguished": 6,
+    "examples": [
+      {
+        "paths": [
+          [
+            206,
+            204,
+            200
+          ],
+          [
+            206,
+            205,
+            200
+          ]
+        ],
+        "patch_ids": [
+          200,
+          204,
+          205,
+          206
+        ],
+        "test_scale": 1.7072703550615984,
+        "common_local_fill": 2.0373433538634464,
+        "local_fill_gap": 0.33007299880184804,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            95,
+            97,
+            46
+          ],
+          [
+            95,
+            98,
+            46
+          ]
+        ],
+        "patch_ids": [
+          46,
+          95,
+          97,
+          98
+        ],
+        "test_scale": 1.9848391335228395,
+        "common_local_fill": 2.2269754050704726,
+        "local_fill_gap": 0.24213627154763318,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            153,
+            151,
+            154
+          ],
+          [
+            153,
+            152,
+            154
+          ]
+        ],
+        "patch_ids": [
+          151,
+          152,
+          153,
+          154
+        ],
+        "test_scale": 3.029824248018135,
+        "common_local_fill": 3.243101740185973,
+        "local_fill_gap": 0.2132774921678382,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            148,
+            156,
+            160
+          ],
+          [
+            148,
+            157,
+            160
+          ]
+        ],
+        "patch_ids": [
+          148,
+          156,
+          157,
+          160
+        ],
+        "test_scale": 1.738676137833577,
+        "common_local_fill": 1.9139930702504497,
+        "local_fill_gap": 0.17531693241687263,
+        "common_cycle_nonboundary": true,
+        "first_global_death_after_test": 1.9139930702504497
+      },
+      {
+        "paths": [
+          [
+            148,
+            156,
+            159
+          ],
+          [
+            148,
+            157,
+            159
+          ]
+        ],
+        "patch_ids": [
+          148,
+          156,
+          157,
+          159
+        ],
+        "test_scale": 1.8645738021505331,
+        "common_local_fill": 2.006886833936734,
+        "local_fill_gap": 0.14231303178620092,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            57,
+            76,
+            59
+          ],
+          [
+            57,
+            77,
+            59
+          ]
+        ],
+        "patch_ids": [
+          57,
+          59,
+          76,
+          77
+        ],
+        "test_scale": 1.6022522563401835,
+        "common_local_fill": 1.7444757916568385,
+        "local_fill_gap": 0.142223535316655,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            78,
+            76,
+            59
+          ],
+          [
+            78,
+            77,
+            59
+          ]
+        ],
+        "patch_ids": [
+          59,
+          76,
+          77,
+          78
+        ],
+        "test_scale": 1.6022522563401835,
+        "common_local_fill": 1.7444757916568385,
+        "local_fill_gap": 0.142223535316655,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            151,
+            156,
+            160
+          ],
+          [
+            151,
+            157,
+            160
+          ]
+        ],
+        "patch_ids": [
+          151,
+          156,
+          157,
+          160
+        ],
+        "test_scale": 2.6430577585952397,
+        "common_local_fill": 2.7741252729208563,
+        "local_fill_gap": 0.13106751432561659,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            152,
+            156,
+            160
+          ],
+          [
+            152,
+            157,
+            160
+          ]
+        ],
+        "patch_ids": [
+          152,
+          156,
+          157,
+          160
+        ],
+        "test_scale": 2.6430577585952397,
+        "common_local_fill": 2.7741252729208563,
+        "local_fill_gap": 0.13106751432561659,
+        "common_cycle_nonboundary": false
+      },
+      {
+        "paths": [
+          [
+            149,
+            158,
+            0
+          ],
+          [
+            149,
+            159,
+            0
+          ]
+        ],
+        "patch_ids": [
+          0,
+          149,
+          158,
+          159
+        ],
+        "test_scale": 1.6331910225424393,
+        "common_local_fill": 1.7602831785009612,
+        "local_fill_gap": 0.12709215595852186,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            165,
+            158,
+            0
+          ],
+          [
+            165,
+            159,
+            0
+          ]
+        ],
+        "patch_ids": [
+          0,
+          158,
+          159,
+          165
+        ],
+        "test_scale": 1.6331910225424393,
+        "common_local_fill": 1.7595860548011932,
+        "local_fill_gap": 0.12639503225875393,
+        "common_cycle_nonboundary": true
+      },
+      {
+        "paths": [
+          [
+            76,
+            56,
+            78
+          ],
+          [
+            76,
+            57,
+            78
+          ]
+        ],
+        "patch_ids": [
+          56,
+          57,
+          76,
+          78
+        ],
+        "test_scale": 1.6022522563401835,
+        "common_local_fill": 1.714882783120219,
+        "local_fill_gap": 0.11263052678003538,
+        "common_cycle_nonboundary": false
+      }
+    ]
+  }
+]

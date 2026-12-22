@@ -1,0 +1,9 @@
+mode,top_k,rmsd_cutoff,n_targets,available,descriptors,ftdmp,descriptor_vote,full,edge,conventional,physics,edge_vote,edge_plus_witness_h1,edge_plus_witness_curves,topo_rips,topo_cech,topo_alpha,topo_dowker,topo_radial_lower_star,topo_ordinary_glmy,descriptors_min,descriptors_max,gain,gain_min,gain_max,both,descriptors_only,ftdmp_only,neither
+bound,10,5,47,44,38,41,40,42,42,42,42,42,42,42,36,37,38,37,23,37,38,38,-3,-3,-3,36,2,5,4
+bound,10,7.5,47,44,38,42,41,43,42,42,42,42,42,42,38,38,38,38,28,38,38,38,-4,-4,-4,37,1,5,4
+bound,10,10,47,44,39,42,41,43,42,42,42,42,42,42,39,39,40,39,30,39,39,39,-3,-3,-3,38,1,4,4
+bound,10,12.5,47,46,40,43,43,44,44,44,44,44,44,44,44,43,43,40,32,41,40,40,-3,-3,-3,38,2,5,2
+unbound,10,5,47,3,1,0,1,1,1,0,1,1,1,1,0,0,0,0,0,0,1,1,1,1,1,0,1,0,46
+unbound,10,7.5,47,13,6,3,7,7,6,5,7,6,7,7,4,5,4,5,1,5,6,6,3,3,3,3,3,0,41
+unbound,10,10,47,19,15,6,13,11,10,8,8,8,9,10,8,11,7,9,6,9,15,15,9,9,9,6,9,0,32
+unbound,10,12.5,47,26,17,6,15,15,14,12,11,13,14,14,13,15,13,11,8,14,17,17,11,11,11,6,11,0,30

@@ -1,0 +1,8553 @@
+{
+  "1A74": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1AZP",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1B3T",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1AZP",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1B3T",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 14.0,
+        "4.0": 14.5,
+        "5.5": 17.5,
+        "7.5": 18.5,
+        "10.0": 19.5,
+        "13.0": 20.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1AZP": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1B3T",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1B3T",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 62.5,
+        "4.0": 62.5,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 13.0,
+        "2.5": 13.0,
+        "4.0": 12.0,
+        "5.5": 12.5,
+        "7.5": 13.5,
+        "10.0": 15.5,
+        "13.0": 15.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 5.5,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1B3T": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 62.5,
+        "2.5": 62.5,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 14.5,
+        "2.5": 14.5,
+        "4.0": 16.0,
+        "5.5": 16.5,
+        "7.5": 16.0,
+        "10.0": 17.5,
+        "13.0": 16.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 4.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1BDT": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 62.5,
+        "2.5": 62.5,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 12.0,
+        "4.0": 14.0,
+        "5.5": 15.0,
+        "7.5": 19.0,
+        "10.0": 17.5,
+        "13.0": 19.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 4.0,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1BY4": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1CMA",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 64.0,
+        "2.5": 64.5,
+        "4.0": 64.5,
+        "5.5": 64.5,
+        "7.5": 64.5,
+        "10.0": 64.5,
+        "13.0": 64.5
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 15.0,
+        "4.0": 15.0,
+        "5.5": 17.0,
+        "7.5": 18.0,
+        "10.0": 17.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 2.5,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1CMA": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1DDN",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 63.0,
+        "2.5": 63.0,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 64.0,
+        "13.0": 64.0
+      },
+      "unbound": {
+        "0.0": 13.5,
+        "2.5": 13.5,
+        "4.0": 13.5,
+        "5.5": 13.5,
+        "7.5": 15.5,
+        "10.0": 16.5,
+        "13.0": 14.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1DDN": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DFM",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 13.0,
+        "2.5": 13.0,
+        "4.0": 14.0,
+        "5.5": 15.5,
+        "7.5": 17.0,
+        "10.0": 16.5,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1DFM": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 11.5,
+        "2.5": 12.0,
+        "4.0": 12.5,
+        "5.5": 13.5,
+        "7.5": 14.5,
+        "10.0": 16.0,
+        "13.0": 15.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1DIZ": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 14.0,
+        "4.0": 15.0,
+        "5.5": 15.0,
+        "7.5": 14.5,
+        "10.0": 15.5,
+        "13.0": 14.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1EA4": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EMH",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 14.0,
+        "4.0": 16.5,
+        "5.5": 17.0,
+        "7.5": 17.5,
+        "10.0": 18.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1EMH": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EYU",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 14.0,
+        "4.0": 14.0,
+        "5.5": 15.5,
+        "7.5": 16.0,
+        "10.0": 15.0,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1EYU": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1F4K",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 62.5,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 64.0,
+        "13.0": 64.5
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 16.0,
+        "4.0": 17.0,
+        "5.5": 18.0,
+        "7.5": 19.0,
+        "10.0": 18.0,
+        "13.0": 19.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 13.0,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1F4K": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1FOK",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 16.5,
+        "4.0": 16.5,
+        "5.5": 18.0,
+        "7.5": 17.0,
+        "10.0": 17.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 5.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1FOK": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1G9Z",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 14.5,
+        "2.5": 14.5,
+        "4.0": 15.0,
+        "5.5": 14.5,
+        "7.5": 13.5,
+        "10.0": 14.5,
+        "13.0": 13.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1G9Z": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1H9T",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 64.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 17.0,
+        "2.5": 17.0,
+        "4.0": 17.5,
+        "5.5": 17.5,
+        "7.5": 15.5,
+        "10.0": 16.0,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1H9T": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1HJC",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 18.0,
+        "4.0": 18.0,
+        "5.5": 16.5,
+        "7.5": 17.5,
+        "10.0": 17.5,
+        "13.0": 18.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 2.5
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1HJC": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1JJ4",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 62.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 17.0,
+        "2.5": 17.0,
+        "4.0": 18.5,
+        "5.5": 19.0,
+        "7.5": 18.5,
+        "10.0": 19.5,
+        "13.0": 19.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1JJ4": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JT0",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 62.5,
+        "4.0": 62.5,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 15.5,
+        "2.5": 16.0,
+        "4.0": 16.0,
+        "5.5": 15.0,
+        "7.5": 16.0,
+        "10.0": 17.0,
+        "13.0": 17.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 5.5,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1JT0": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1K79",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 16.5,
+        "2.5": 16.5,
+        "4.0": 18.0,
+        "5.5": 17.5,
+        "7.5": 16.0,
+        "10.0": 16.0,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1K79": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1KC6",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 16.0,
+        "4.0": 18.0,
+        "5.5": 17.0,
+        "7.5": 15.5,
+        "10.0": 16.5,
+        "13.0": 13.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1KC6": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KSY",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 15.0,
+        "2.5": 15.0,
+        "4.0": 16.0,
+        "5.5": 17.0,
+        "7.5": 16.5,
+        "10.0": 16.5,
+        "13.0": 19.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1KSY": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1MNN",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 63.0,
+        "2.5": 63.0,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 64.0,
+        "10.0": 64.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 16.5,
+        "2.5": 18.5,
+        "4.0": 18.5,
+        "5.5": 19.0,
+        "7.5": 21.0,
+        "10.0": 21.0,
+        "13.0": 22.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1MNN": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1O3T",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 62.5,
+        "5.5": 62.5,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 16.5,
+        "2.5": 16.5,
+        "4.0": 17.5,
+        "5.5": 18.5,
+        "7.5": 16.5,
+        "10.0": 17.5,
+        "13.0": 20.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1O3T": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1PT3",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 16.0,
+        "4.0": 16.0,
+        "5.5": 17.0,
+        "7.5": 18.0,
+        "10.0": 18.5,
+        "13.0": 18.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1PT3": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 63.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 15.0,
+        "2.5": 15.0,
+        "4.0": 16.0,
+        "5.5": 17.0,
+        "7.5": 14.0,
+        "10.0": 16.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 5.5
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1QNE": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 15.0,
+        "2.5": 15.5,
+        "4.0": 15.5,
+        "5.5": 17.5,
+        "7.5": 18.0,
+        "10.0": 18.0,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 5.5,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1QRV": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 14.5,
+        "2.5": 14.5,
+        "4.0": 16.5,
+        "5.5": 16.5,
+        "7.5": 16.5,
+        "10.0": 16.0,
+        "13.0": 15.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1R4O": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 13.0,
+        "2.5": 13.5,
+        "4.0": 14.5,
+        "5.5": 15.5,
+        "7.5": 15.0,
+        "10.0": 14.5,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 5.5
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1RPE": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 63.5,
+        "10.0": 63.5,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 17.0,
+        "2.5": 17.0,
+        "4.0": 17.5,
+        "5.5": 18.5,
+        "7.5": 20.5,
+        "10.0": 19.5,
+        "13.0": 23.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1RVA": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1TRO",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 18.0,
+        "4.0": 18.0,
+        "5.5": 17.0,
+        "7.5": 18.5,
+        "10.0": 19.0,
+        "13.0": 17.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1TRO": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 61.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 14.0,
+        "2.5": 15.0,
+        "4.0": 17.5,
+        "5.5": 18.0,
+        "7.5": 18.5,
+        "10.0": 19.5,
+        "13.0": 17.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 0.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1VAS": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VRR",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 15.0,
+        "2.5": 16.0,
+        "4.0": 16.5,
+        "5.5": 16.5,
+        "7.5": 17.5,
+        "10.0": 18.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1VRR": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1W0T",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 16.0,
+        "4.0": 17.5,
+        "5.5": 17.5,
+        "7.5": 16.5,
+        "10.0": 16.5,
+        "13.0": 14.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 5.5,
+      "unbound": 4.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "blend",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1W0T": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1Z63",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 13.0,
+        "2.5": 13.0,
+        "4.0": 14.5,
+        "5.5": 14.5,
+        "7.5": 17.5,
+        "10.0": 17.5,
+        "13.0": 20.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 5.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "1Z63": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z9C",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 62.5,
+        "2.5": 63.0,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 15.0,
+        "2.5": 15.0,
+        "4.0": 15.5,
+        "5.5": 15.5,
+        "7.5": 16.5,
+        "10.0": 16.5,
+        "13.0": 18.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 2.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1Z9C": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1ZME",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 16.0,
+        "2.5": 16.0,
+        "4.0": 16.0,
+        "5.5": 16.0,
+        "7.5": 16.0,
+        "10.0": 16.0,
+        "13.0": 18.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1ZME": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZS4",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 14.5,
+        "2.5": 14.5,
+        "4.0": 15.0,
+        "5.5": 15.0,
+        "7.5": 15.0,
+        "10.0": 15.0,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "pure_ml",
+          "alpha_jury": 0.0,
+          "slices": [
+            5,
+            10,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.5,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "1ZS4": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "2C5R",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 12.0,
+        "4.0": 12.5,
+        "5.5": 12.5,
+        "7.5": 14.0,
+        "10.0": 17.0,
+        "13.0": 18.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "2C5R": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2FIO",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 62.5,
+        "2.5": 62.5,
+        "4.0": 63.0,
+        "5.5": 63.0,
+        "7.5": 65.0,
+        "10.0": 65.0,
+        "13.0": 64.5
+      },
+      "unbound": {
+        "0.0": 12.5,
+        "2.5": 12.5,
+        "4.0": 13.5,
+        "5.5": 13.5,
+        "7.5": 14.0,
+        "10.0": 17.0,
+        "13.0": 17.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "2FIO": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FL3",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 14.5,
+        "2.5": 14.5,
+        "4.0": 15.5,
+        "5.5": 15.5,
+        "7.5": 17.5,
+        "10.0": 19.5,
+        "13.0": 17.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 13.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "2FL3": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2IRF"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 62.5,
+        "5.5": 62.5,
+        "7.5": 63.0,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 11.5,
+        "2.5": 12.5,
+        "4.0": 13.0,
+        "5.5": 13.0,
+        "7.5": 13.0,
+        "10.0": 14.0,
+        "13.0": 15.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_ml_unb",
+          "alpha_jury": 0.35,
+          "slices": [
+            5,
+            10,
+            20,
+            35
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.8,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "2IRF": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2OAA"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 62.5,
+        "13.0": 62.5
+      },
+      "unbound": {
+        "0.0": 12.5,
+        "2.5": 13.0,
+        "4.0": 13.5,
+        "5.5": 14.0,
+        "7.5": 14.5,
+        "10.0": 14.5,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "2OAA": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "3BAM",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 61.5,
+        "10.0": 61.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 12.0,
+        "4.0": 14.0,
+        "5.5": 14.0,
+        "7.5": 12.5,
+        "10.0": 12.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 4.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_strong",
+          "alpha_jury": 0.75,
+          "slices": [
+            5,
+            7,
+            10,
+            14,
+            18,
+            22
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.7,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "3BAM": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3CRO"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.0,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 13.5,
+        "4.0": 14.5,
+        "5.5": 15.0,
+        "7.5": 15.0,
+        "10.0": 16.0,
+        "13.0": 17.0
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 13.0
+    },
+    "configuration": {
+      "bound": [
+        "blend",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "3CRO": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "4KTQ"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.0,
+        "2.5": 61.0,
+        "4.0": 61.5,
+        "5.5": 61.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 61.5
+      },
+      "unbound": {
+        "0.0": 10.0,
+        "2.5": 12.0,
+        "4.0": 12.5,
+        "5.5": 14.0,
+        "7.5": 17.5,
+        "10.0": 17.0,
+        "13.0": 15.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 7.5,
+      "unbound": 7.5
+    },
+    "configuration": {
+      "bound": [
+        "permode",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  },
+  "4KTQ": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "3CRO"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "7MHT"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "3CRO"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 63.5,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 12.0,
+        "2.5": 12.0,
+        "4.0": 13.0,
+        "5.5": 13.5,
+        "7.5": 14.0,
+        "10.0": 17.0,
+        "13.0": 14.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 10.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_wide_unb",
+          "alpha_jury": 0.6,
+          "slices": [
+            5,
+            10,
+            15,
+            25,
+            40
+          ],
+          "cluster_thr": 0.85,
+          "w_cw": 0.75,
+          "pose_sigma": 8.0,
+          "include_phys_in_jury": false
+        }
+      ]
+    }
+  },
+  "7MHT": {
+    "validation_targets": {
+      "bound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "4KTQ"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "3CRO"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ],
+      "unbound": [
+        [
+          "1A74",
+          "1B3T",
+          "1DFM",
+          "1F4K",
+          "1JJ4",
+          "1PT3",
+          "1RVA",
+          "1Z63",
+          "2FIO",
+          "4KTQ"
+        ],
+        [
+          "1AZP",
+          "1DDN",
+          "1EMH",
+          "1EYU",
+          "1HJC",
+          "1RPE",
+          "1W0T",
+          "2C5R",
+          "3BAM"
+        ],
+        [
+          "1CMA",
+          "1H9T",
+          "1KC6",
+          "1KSY",
+          "1R4O",
+          "1VRR",
+          "1ZS4",
+          "2OAA",
+          "3CRO"
+        ],
+        [
+          "1BY4",
+          "1EA4",
+          "1G9Z",
+          "1K79",
+          "1MNN",
+          "1QRV",
+          "1VAS",
+          "1ZME",
+          "2IRF"
+        ],
+        [
+          "1BDT",
+          "1DIZ",
+          "1FOK",
+          "1JT0",
+          "1O3T",
+          "1QNE",
+          "1TRO",
+          "1Z9C",
+          "2FL3"
+        ]
+      ]
+    },
+    "radius_objectives": {
+      "bound": {
+        "0.0": 61.5,
+        "2.5": 61.5,
+        "4.0": 61.5,
+        "5.5": 62.5,
+        "7.5": 62.5,
+        "10.0": 62.5,
+        "13.0": 63.0
+      },
+      "unbound": {
+        "0.0": 13.0,
+        "2.5": 13.5,
+        "4.0": 14.5,
+        "5.5": 15.5,
+        "7.5": 15.5,
+        "10.0": 16.5,
+        "13.0": 16.5
+      }
+    },
+    "chosen_radius": {
+      "bound": 13.0,
+      "unbound": 10.0
+    },
+    "configuration": {
+      "bound": [
+        "pooled",
+        {
+          "name": "jury_pure",
+          "alpha_jury": 0.9,
+          "slices": [
+            5,
+            6,
+            8,
+            10,
+            13,
+            16,
+            20
+          ],
+          "cluster_thr": 0.9,
+          "w_cw": 0.65,
+          "pose_sigma": 5.5,
+          "include_phys_in_jury": true
+        }
+      ],
+      "unbound": [
+        "pooled",
+        {
+          "name": "jury_tight",
+          "alpha_jury": 0.55,
+          "slices": [
+            4,
+            6,
+            8,
+            12,
+            16,
+            20
+          ],
+          "cluster_thr": 0.88,
+          "w_cw": 0.65,
+          "pose_sigma": 6.0,
+          "include_phys_in_jury": true
+        }
+      ]
+    }
+  }
+}

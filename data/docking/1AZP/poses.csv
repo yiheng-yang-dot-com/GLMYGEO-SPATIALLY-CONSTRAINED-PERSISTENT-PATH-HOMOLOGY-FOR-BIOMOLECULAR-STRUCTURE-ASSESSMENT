@@ -1,0 +1,3 @@
+file,structure_id,direct_rank,ftdmp_rank,vote_rank,published_ligand_rmsd
+ftdmp.pdb,1AZP_ftd136s0d691327p11p0n23p126p99p306,7,8,8,31.079
+direct.pdb,1AZP_ftd160s0d691327p5p5p22p261p117p230,6,56,11,9.408

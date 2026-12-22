@@ -1,0 +1,100 @@
+[
+  {
+    "structure": "3dRNA-3L0U-10",
+    "mode": "sparse",
+    "raw_events": 2511,
+    "events": 297,
+    "patches": 200,
+    "edges": 472,
+    "mapped_patches": {
+      "108": [
+        108
+      ],
+      "109": [
+        109
+      ],
+      "112": [
+        112
+      ],
+      "113": [
+        113
+      ]
+    },
+    "status": "filled",
+    "paths": [
+      [
+        109,
+        112,
+        108
+      ],
+      [
+        109,
+        113,
+        108
+      ]
+    ],
+    "cycle_birth": 0.9843006873113411,
+    "shortcut_present": false,
+    "local_common": 1.4071888934574202,
+    "local_pairwise": 0.9843006873113411,
+    "common": {
+      "first_fill": 1.4071888934574202,
+      "without_either_local_path": true,
+      "active_two_paths": 578
+    },
+    "pairwise": {
+      "first_fill": 0.9843006873113411,
+      "without_either_local_path": true,
+      "active_two_paths": 391
+    }
+  },
+  {
+    "structure": "3dRNA-3L0U-10",
+    "mode": "all_events",
+    "raw_events": 2511,
+    "events": 2511,
+    "patches": 1706,
+    "edges": 17716,
+    "mapped_patches": {
+      "108": [
+        878
+      ],
+      "109": [
+        879
+      ],
+      "112": [
+        896
+      ],
+      "113": [
+        897
+      ]
+    },
+    "status": "filled",
+    "paths": [
+      [
+        879,
+        896,
+        878
+      ],
+      [
+        879,
+        897,
+        878
+      ]
+    ],
+    "cycle_birth": 0.9843006873112576,
+    "shortcut_present": false,
+    "local_common": 1.4071888934571934,
+    "local_pairwise": 0.9843006873112576,
+    "common": {
+      "first_fill": 1.4071888934571926,
+      "without_either_local_path": true,
+      "active_two_paths": 49740
+    },
+    "pairwise": {
+      "first_fill": 0.9843006873112576,
+      "without_either_local_path": true,
+      "active_two_paths": 20515
+    }
+  }
+]

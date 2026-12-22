@@ -1,0 +1,17 @@
+task,variant,n_targets,n_models,rho_global_pooled,rho_global_mean_target_abs,rho_global_mean_target_signed,auc_lddt75,mean_top1_lddt,top5_success_pct,top10_success_pct
+CASP16_42,CS-PPH (full),42,6680,0.834,0.7015,0.7015,0.9078,59.39,11.9,38.1
+CASP16_42,CS-PPH (no C4' consensus),42,6680,0.5499,0.5624,0.5624,0.7392,57.57,9.5,21.4
+CASP16_42,w/o CW-PW Diff Block,42,6680,0.8323,0.7001,0.7001,0.9081,59.25,11.9,38.1
+CASP16_42,w/o Joint-Gap Block,42,6680,0.8233,0.6928,0.6928,0.8987,58.92,16.7,35.7
+CASP16_42,PW Filtration Only (No CW/Gap/Wit),42,6680,0.8312,0.7014,0.7014,0.9074,59.24,21.4,38.1
+CASP16_42,w/o Statistical Potentials (CS-PPH + Geom + Pool),42,6680,0.8306,0.7039,0.7039,0.9012,59.37,26.2,31.0
+CASP16_42,CS-PPH descriptors only,42,6680,0.2906,0.465,0.465,0.5375,56.52,14.3,38.1
+CASP16_42,Potentials + geometry only,42,6680,0.5494,0.5387,0.5355,0.7437,57.18,19.0,21.4
+CASP15_12,CS-PPH (full),12,1623,0.8621,0.7822,0.7822,0.9681,68.97,50.0,75.0
+CASP15_12,CS-PPH (no C4' consensus),12,1623,0.6736,0.6158,0.6158,0.8545,64.82,41.7,58.3
+CASP15_12,w/o CW-PW Diff Block,12,1623,0.8638,0.7858,0.7858,0.9679,66.35,50.0,83.3
+CASP15_12,w/o Joint-Gap Block,12,1623,0.8821,0.7974,0.7974,0.969,67.14,50.0,66.7
+CASP15_12,PW Filtration Only (No CW/Gap/Wit),12,1623,0.8892,0.811,0.811,0.977,70.16,58.3,75.0
+CASP15_12,w/o Statistical Potentials (CS-PPH + Geom + Pool),12,1623,0.8397,0.7503,0.7503,0.9388,67.78,33.3,66.7
+CASP15_12,CS-PPH descriptors only,12,1623,0.3283,0.4548,0.445,0.805,63.42,41.7,41.7
+CASP15_12,Potentials + geometry only,12,1623,0.6993,0.6675,0.6675,0.8694,64.09,50.0,75.0

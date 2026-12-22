@@ -1,0 +1,9 @@
+dataset,variant,score,rho_pooled,rho_target_mean,auc_lddt75,top1_mean_lddt
+CASP15,full,score_corr,0.8621,0.7822,0.9681,68.97
+CASP15,full,score_peak,0.7781,0.7399,0.9413,68.97
+CASP15,no consensus,score_corr,0.6736,0.6158,0.8545,67.46
+CASP15,no consensus,score_peak,0.6668,0.623,0.87,64.82
+CASP16,full,score_corr,0.834,0.7015,0.9078,59.45
+CASP16,full,score_peak,0.7301,0.671,0.8528,59.39
+CASP16,no consensus,score_corr,0.5499,0.5624,0.7392,57.83
+CASP16,no consensus,score_peak,0.5286,0.5704,0.7307,57.57

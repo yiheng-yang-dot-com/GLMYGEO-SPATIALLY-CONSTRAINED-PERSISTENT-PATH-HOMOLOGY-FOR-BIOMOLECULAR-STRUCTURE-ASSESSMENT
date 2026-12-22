@@ -1,0 +1,3 @@
+target,model_chain,reference_chain,reason,evidence
+R1281,1,0,single RNA target chain alias verified by exact target resnum/icode/base mapping,Official target numbering is the residue-number basis; all 164 CASP16 models use chain 1 and all 718 resolved reference-chain-0 positions map exactly by residue number, insertion code, and base
+R1283v2,3,0,single RNA target chain alias verified by exact target resnum/icode/base mapping,Official target numbering is the residue-number basis; all 152 CASP16 models use chain 3 and all 327 resolved reference-chain-0 positions map exactly by residue number, insertion code, and base; unresolved reference positions are not compressed

@@ -1,0 +1,7 @@
+mode,tie_order,n_targets,direct_lower,equal,direct_higher,direct_median,ftdmp_median,paired_median_improvement,bootstrap_lower,bootstrap_upper,median_lower,median_upper,binomial_coverage,p_sign
+bound,archived,47,4,31,12,1.496,1.384,0,0,0,0,0,0.960013943174,0.0768127441406
+bound,least_favorable,47,4,31,12,1.496,1.384,0,0,0,0,0,0.960013943174,0.0768127441406
+bound,most_favorable,47,4,31,12,1.496,1.384,0,0,0,0,0,0.960013943174,0.0768127441406
+unbound,archived,47,37,2,8,18.987,22.101,3.018,0.931,8.788,0.931,8.788,0.960013943174,1.53740901965e-05
+unbound,least_favorable,47,37,2,8,18.987,22.101,3.018,0.931,8.788,0.931,8.788,0.960013943174,1.53740901965e-05
+unbound,most_favorable,47,37,2,8,18.987,22.101,3.018,0.931,8.788,0.931,8.788,0.960013943174,1.53740901965e-05

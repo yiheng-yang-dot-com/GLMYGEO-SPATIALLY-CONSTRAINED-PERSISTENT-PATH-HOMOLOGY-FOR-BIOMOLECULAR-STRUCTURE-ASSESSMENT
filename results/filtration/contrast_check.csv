@@ -1,0 +1,2 @@
+pw_added,pw_changed,pw_delta,cw_added,cw_changed,cw_delta,dataset,structure_id,vertices,edges,scope_recorded,neighbors,cached_paths,fresh_paths,max_path_error,cache_seconds,pw_bars,pw_match,pw_before,pw_after,cw_bars,cw_match,cw_before,cw_after,fresh_seconds
+215,True,-0.055521813484402216,20,True,-0.18143516600702014,CASP15,R1126TS238_3,1089,6503,False,12,18125,25246,3.2432390106862385e-14,7.249130055308342,5415,True,2.573504393089933,2.5179825796055306,5415,True,181.52111851538112,181.33968334937447,131.21483448892832

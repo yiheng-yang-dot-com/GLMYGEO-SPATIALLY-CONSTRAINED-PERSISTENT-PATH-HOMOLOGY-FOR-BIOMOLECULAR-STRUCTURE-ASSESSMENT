@@ -1,0 +1,47 @@
+target,reference,status,reason
+R0250,R1250,include,CASP16 refinement target alias and matching official residue numbering
+R0251,R1251,include,CASP16 refinement target alias and matching official residue numbering
+R0252,R1252,include,CASP16 refinement target alias and matching official residue numbering
+R0253,R1253v1,include,Official CASP numbering maps R0253 chain 0 to R1253v1 chain 0; preserve native version separately
+R0253,R1253v2,include,Official CASP numbering maps R0253 chain 0 to R1253v2 chain 0; preserve native version separately
+R0254,R1254,include,CASP16 refinement target alias and matching official residue numbering
+R0281,R1281,include,Unique full-length target-reference correspondence
+R0283,R1283v1,include,Official CASP target alias; chain 0 numbered residues map to R1283v1; native coordinate mask retained
+R0283,R1283v2,include,Official CASP target alias; chain 0 numbered residues map to R1283v2; native coordinate mask retained
+R0283,R1283v3,include,Official CASP target alias; chain 0 numbered residues map to R1283v3; native coordinate mask retained
+R0285,R1285,include,CASP16 refinement target alias and matching official residue numbering
+R1203,R1203v1,include,CASP16 ensemble provides two native conformers; use official best-ground-truth-metric rule and retain raw labels
+R1203,R1203v2,include,CASP16 ensemble provides two native conformers; use official best-ground-truth-metric rule and retain raw labels
+R1205,R1205,include,Exact target-reference identifier
+R1209,R1209,include,Exact target-reference identifier
+R1211,R1211,include,Exact target-reference identifier
+R1212,R1212,include,Exact target-reference identifier
+R1241,R1241,include,Exact target-reference identifier
+R1242,R1242,include,Exact target-reference identifier
+R1248,R1248,include,Exact target-reference identifier
+R1250,R1250,include,Exact target-reference identifier
+R1251,R1251,include,Exact target-reference identifier
+R1252,R1252,include,Exact target-reference identifier
+R1253v1,R1253v1,include,Exact target-reference variant identifier
+R1253v2,R1253v2,include,Exact target-reference variant identifier
+R1254,R1254,include,Exact target-reference identifier
+R1255,R1255,include,Exact target-reference identifier
+R1256,R1256,include,Exact target-reference identifier
+R1261,R1261,include,Exact target-reference identifier
+R1261v1,R1261,include,Officially numbered variant alias; same reference ID
+R1262,R1262,include,Exact target-reference identifier
+R1262v1,R1262,include,Officially numbered variant alias; same reference ID
+R1263,R1263,include,Exact target-reference identifier
+R1263v1,R1263,include,Officially numbered variant alias; same reference ID
+R1264,R1264,include,Exact target-reference identifier
+R1264v1,R1264,include,Officially numbered variant alias; same reference ID
+R1271,R1271,include,Exact target-reference identifier
+R1281,R1281,include,Exact target-reference identifier
+R1283v1,R1283v1,include,Exact target-reference variant identifier
+R1283v2,R1283v2,include,Exact target-reference variant identifier
+R1283v3,R1283v3,include,Exact target-reference variant identifier
+R1285,R1285,include,Exact target-reference identifier
+R1286,R1286,include,Exact target-reference identifier
+R1288,R1288,include,Exact target-reference identifier
+R1293,R1293,include,Exact target-reference identifier
+R1296,R1296,include,Exact target-reference identifier

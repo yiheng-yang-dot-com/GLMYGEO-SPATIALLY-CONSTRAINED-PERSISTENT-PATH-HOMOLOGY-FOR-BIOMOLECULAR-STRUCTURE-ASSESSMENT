@@ -1,0 +1,42 @@
+{
+  "bound": {
+    "pairs_top1": {
+      "both": 37,
+      "cspph_only": 3,
+      "ftdmp_only": 2,
+      "mcnemar_exact_p": 1.0
+    },
+    "pairs_top5": {
+      "both": 40,
+      "cspph_only": 2,
+      "ftdmp_only": 0,
+      "mcnemar_exact_p": 0.5
+    },
+    "pairs_top10": {
+      "both": 42,
+      "cspph_only": 1,
+      "ftdmp_only": 0,
+      "mcnemar_exact_p": 1.0
+    }
+  },
+  "unbound": {
+    "pairs_top1": {
+      "both": 2,
+      "cspph_only": 2,
+      "ftdmp_only": 1,
+      "mcnemar_exact_p": 1.0
+    },
+    "pairs_top5": {
+      "both": 3,
+      "cspph_only": 7,
+      "ftdmp_only": 2,
+      "mcnemar_exact_p": 0.1797
+    },
+    "pairs_top10": {
+      "both": 5,
+      "cspph_only": 6,
+      "ftdmp_only": 1,
+      "mcnemar_exact_p": 0.125
+    }
+  }
+}

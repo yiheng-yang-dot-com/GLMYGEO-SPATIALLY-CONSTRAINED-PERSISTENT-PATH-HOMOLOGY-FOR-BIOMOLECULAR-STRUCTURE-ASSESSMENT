@@ -1,0 +1,207 @@
+{
+  "protocol": "Three-seed ensembles. Metal3D and ZincSight use the combined validation set. The 32-structure holdout uses ion_val only.",
+  "classifier_mix": {
+    "training": [
+      {
+        "minimum_ligands": 2,
+        "positive_A": 1.55,
+        "negative_A": 4.5
+      },
+      {
+        "minimum_ligands": 3,
+        "positive_A": 1.25,
+        "negative_A": 4.0
+      }
+    ],
+    "fixed_second_weight": {
+      "metal3d": 0.5,
+      "zincsight": 1.0,
+      "holdout": 0.7
+    }
+  },
+  "validation": {
+    "metal3d_5A_precision_ge_0.935": {
+      "cluster_r": 2.5,
+      "cutoff": 0.44000000000000006,
+      "val": {
+        "TP": 145,
+        "FP": 10,
+        "sites": 269,
+        "preds": 227,
+        "P": 0.9355,
+        "R": 0.539,
+        "F1": 0.684,
+        "MAD_mean": 0.573,
+        "MAD_sd": 0.628,
+        "MAD_median": 0.44,
+        "MAD_all_mean": 1.28
+      }
+    },
+    "metal3d_5A_max_f1": {
+      "cluster_r": 2.5,
+      "cutoff": 0.44000000000000006,
+      "val": {
+        "TP": 145,
+        "FP": 10,
+        "sites": 269,
+        "preds": 227,
+        "P": 0.9355,
+        "R": 0.539,
+        "F1": 0.684,
+        "MAD_mean": 0.573,
+        "MAD_sd": 0.628,
+        "MAD_median": 0.44,
+        "MAD_all_mean": 1.28
+      }
+    },
+    "zincsight_2A_max_f1": {
+      "cluster_r": 3.0,
+      "cutoff": 0.74,
+      "val": {
+        "TP": 122,
+        "FP": 11,
+        "sites": 129,
+        "preds": 139,
+        "P": 0.9173,
+        "R": 0.9457,
+        "F1": 0.9313,
+        "MAD_mean": 0.358,
+        "MAD_sd": 0.243,
+        "MAD_median": 0.326,
+        "MAD_all_mean": 0.402
+      }
+    },
+    "holdout_1A_max_f1": {
+      "cluster_r": 3.0,
+      "cutoff": 0.76,
+      "val": {
+        "matched": 104,
+        "predictions": 113,
+        "references": 125,
+        "P": 0.9204,
+        "R": 0.832,
+        "F1": 0.8739,
+        "median_error_A": 0.318,
+        "mean_error_A": 0.333
+      }
+    }
+  },
+  "test": {
+    "metal3d_189_5A_precision_rule": {
+      "TP": 93,
+      "FP": 9,
+      "sites": 189,
+      "preds": 153,
+      "P": 0.9118,
+      "R": 0.4921,
+      "F1": 0.6392,
+      "MAD_mean": 0.503,
+      "MAD_sd": 0.382,
+      "MAD_median": 0.389,
+      "MAD_all_mean": 1.638
+    },
+    "metal3d_189_5A_max_f1_rule": {
+      "TP": 93,
+      "FP": 9,
+      "sites": 189,
+      "preds": 153,
+      "P": 0.9118,
+      "R": 0.4921,
+      "F1": 0.6392,
+      "MAD_mean": 0.503,
+      "MAD_sd": 0.382,
+      "MAD_median": 0.389,
+      "MAD_all_mean": 1.638
+    },
+    "zincsight_86_2A": {
+      "TP": 79,
+      "FP": 10,
+      "sites": 86,
+      "preds": 92,
+      "P": 0.8876,
+      "R": 0.9186,
+      "F1": 0.9029,
+      "MAD_mean": 0.342,
+      "MAD_sd": 0.229,
+      "MAD_median": 0.327,
+      "MAD_all_mean": 0.395
+    },
+    "zincsight_86_5A": {
+      "TP": 79,
+      "FP": 10,
+      "sites": 86,
+      "preds": 92,
+      "P": 0.8876,
+      "R": 0.9186,
+      "F1": 0.9029,
+      "MAD_mean": 0.342,
+      "MAD_sd": 0.229,
+      "MAD_median": 0.327,
+      "MAD_all_mean": 0.942
+    },
+    "zincsight_86_pr_auc": {
+      "2A": 0.9325,
+      "5A": 0.9372,
+      "2A_clustered": 0.92,
+      "5A_clustered": 0.927
+    },
+    "holdout_32_1A": {
+      "matched": 69,
+      "predictions": 80,
+      "references": 86,
+      "P": 0.8625,
+      "R": 0.8023,
+      "F1": 0.8313,
+      "median_error_A": 0.276,
+      "mean_error_A": 0.269
+    }
+  },
+  "bootstrap_95": {
+    "metal3d_189_5A_precision_rule": {
+      "F1_CI": [
+        0.4873,
+        0.7698
+      ],
+      "P_CI": [
+        0.8333,
+        0.9703
+      ],
+      "R_CI": [
+        0.3385,
+        0.6539
+      ]
+    },
+    "metal3d_189_5A_max_f1_rule": {
+      "F1_CI": [
+        0.4873,
+        0.7698
+      ],
+      "P_CI": [
+        0.8333,
+        0.9703
+      ],
+      "R_CI": [
+        0.3385,
+        0.6539
+      ]
+    },
+    "zincsight_86_2A": {
+      "F1_CI": [
+        0.8323,
+        0.9545
+      ],
+      "P_CI": [
+        0.8025,
+        0.956
+      ],
+      "R_CI": [
+        0.84,
+        0.9802
+      ]
+    },
+    "holdout_32_1A_F1": [
+      0.7595,
+      0.9012
+    ]
+  }
+}

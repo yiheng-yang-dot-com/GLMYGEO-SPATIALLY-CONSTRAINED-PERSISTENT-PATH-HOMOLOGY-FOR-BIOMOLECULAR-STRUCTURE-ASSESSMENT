@@ -1,0 +1,410 @@
+{
+  "9g0j": [
+    {
+      "ion": 1,
+      "chain": "A",
+      "resi": 701,
+      "reference": [
+        -40.45,
+        17.972,
+        11.516
+      ],
+      "refined": [
+        -40.64049490347442,
+        18.222162432665638,
+        11.202318594227867
+      ],
+      "centroid": [
+        -40.986182244679796,
+        18.452532341676893,
+        10.698806849085054
+      ],
+      "refined_error_A": 0.44414589415427197,
+      "centroid_error_A": 1.0891314782016155,
+      "donors": [
+        {
+          "chain": "A",
+          "resi": 153,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -40.512,
+            17.14,
+            9.51
+          ],
+          "distance_A": 2.1725800330482654,
+          "refined_distance_A": 2.012840951307652,
+          "centroid_distance_A": 1.8332625762691306
+        },
+        {
+          "chain": "A",
+          "resi": 157,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -39.625,
+            19.824,
+            10.825
+          ],
+          "distance_A": 2.1419640519859353,
+          "refined_distance_A": 1.933774240353896,
+          "centroid_distance_A": 1.9364052655360247
+        },
+        {
+          "chain": "A",
+          "resi": 197,
+          "resn": "GLU",
+          "atom": "OE1",
+          "xyz": [
+            -42.333,
+            18.687,
+            11.519
+          ],
+          "distance_A": 2.014180478507322,
+          "refined_distance_A": 1.7835174735707535,
+          "centroid_distance_A": 1.594242752422936
+        }
+      ],
+      "ligand_donors": [
+        {
+          "chain": "A",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "O6",
+          "xyz": [
+            -41.217,
+            16.206,
+            12.376
+          ],
+          "distance_A": 2.1087069497680324,
+          "refined_distance_A": 2.4030807567511,
+          "centroid_distance_A": 2.813034173956535
+        },
+        {
+          "chain": "A",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "O22",
+          "xyz": [
+            -38.647,
+            17.172,
+            12.037
+          ],
+          "distance_A": 2.0401593075051805,
+          "refined_distance_A": 2.4028225307547046,
+          "centroid_distance_A": 2.9836718252953682
+        },
+        {
+          "chain": "A",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "N1",
+          "xyz": [
+            -40.319,
+            18.498,
+            13.796
+          ],
+          "distance_A": 2.34355221832158,
+          "refined_distance_A": 2.628046531391914,
+          "centroid_distance_A": 3.1685651121041842
+        }
+      ],
+      "donor_plane": {
+        "normal": [
+          0.40748805972660185,
+          -0.5068461391759204,
+          0.7596449646925287
+        ],
+        "reference_A": 1.1274160710818952,
+        "refined_A": 0.68471130890139,
+        "centroid_A": 0.04459558413561504
+      }
+    },
+    {
+      "ion": 2,
+      "chain": "B",
+      "resi": 701,
+      "reference": [
+        -37.773,
+        -13.264,
+        12.146
+      ],
+      "refined": [
+        -38.11087559286601,
+        -13.571987014816065,
+        12.462617499572566
+      ],
+      "centroid": [
+        -38.42451438652306,
+        -13.698911749405248,
+        12.886381078817456
+      ],
+      "refined_error_A": 0.556113800031477,
+      "centroid_error_A": 1.0778605510399495,
+      "donors": [
+        {
+          "chain": "B",
+          "resi": 153,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -38.124,
+            -12.227,
+            13.997
+          ],
+          "distance_A": 2.1505280746830517,
+          "refined_distance_A": 2.040463667332597,
+          "centroid_distance_A": 1.8682364632543769
+        },
+        {
+          "chain": "B",
+          "resi": 157,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -36.9,
+            -14.933,
+            13.177
+          ],
+          "distance_A": 2.1472426504706,
+          "refined_distance_A": 1.9567622247362733,
+          "centroid_distance_A": 1.9828205370938388
+        },
+        {
+          "chain": "B",
+          "resi": 197,
+          "resn": "GLU",
+          "atom": "OE1",
+          "xyz": [
+            -39.534,
+            -14.225,
+            12.013
+          ],
+          "distance_A": 2.010554898529256,
+          "refined_distance_A": 1.629068731797769,
+          "centroid_distance_A": 1.5068250338916243
+        }
+      ],
+      "ligand_donors": [
+        {
+          "chain": "B",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "N1",
+          "xyz": [
+            -37.343,
+            -14.044,
+            9.949
+          ],
+          "distance_A": 2.370676907551935,
+          "refined_distance_A": 2.6703374540419063,
+          "centroid_distance_A": 3.149121603106124
+        },
+        {
+          "chain": "B",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "O6",
+          "xyz": [
+            -38.625,
+            -11.751,
+            10.95
+          ],
+          "distance_A": 2.108432830326828,
+          "refined_distance_A": 2.4224634804580165,
+          "centroid_distance_A": 2.7539292560057707
+        },
+        {
+          "chain": "B",
+          "resi": 702,
+          "resn": "BCN",
+          "atom": "O22",
+          "xyz": [
+            -35.903,
+            -12.453,
+            11.771
+          ],
+          "distance_A": 2.0724975271396624,
+          "refined_distance_A": 2.5700547345563307,
+          "centroid_distance_A": 3.0256248676484656
+        }
+      ],
+      "donor_plane": {
+        "normal": [
+          0.45929467454030115,
+          0.4413520680859349,
+          -0.7708805056136697
+        ],
+        "reference_A": 1.130430152049433,
+        "refined_A": 0.5952407274996107,
+        "centroid_A": 0.06849852351253072
+      }
+    }
+  ],
+  "12um": [
+    {
+      "ion": 1,
+      "chain": "A",
+      "resi": 502,
+      "reference": [
+        6.1273,
+        -5.87039,
+        -6.3124
+      ],
+      "refined": [
+        6.026316750967545,
+        -5.62128190463218,
+        -6.425040675541158
+      ],
+      "centroid": [
+        6.002059753603419,
+        -5.828158756447161,
+        -6.415250362912945
+      ],
+      "refined_error_A": 0.2914453320080846,
+      "centroid_error_A": 0.16747177195223115,
+      "donors": [
+        {
+          "chain": "A",
+          "resi": 457,
+          "resn": "CYS",
+          "atom": "SG",
+          "xyz": [
+            4.08745,
+            -6.8233,
+            -6.58862
+          ],
+          "distance_A": 2.2683304386706977,
+          "refined_distance_A": 2.2870964070168833,
+          "centroid_distance_A": 2.1647386988449515
+        },
+        {
+          "chain": "A",
+          "resi": 460,
+          "resn": "CYS",
+          "atom": "SG",
+          "xyz": [
+            7.72332,
+            -6.99562,
+            -5.1181
+          ],
+          "distance_A": 2.28905545658029,
+          "refined_distance_A": 2.5449399122552845,
+          "centroid_distance_A": 2.4511837252699658
+        },
+        {
+          "chain": "A",
+          "resi": 473,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            6.01805,
+            -4.09955,
+            -5.25563
+          ],
+          "distance_A": 2.0650841873880115,
+          "refined_distance_A": 1.9191815070015312,
+          "centroid_distance_A": 2.081601140211058
+        },
+        {
+          "chain": "A",
+          "resi": 477,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            6.73595,
+            -5.4006,
+            -8.20381
+          ],
+          "distance_A": 2.041712333973619,
+          "refined_distance_A": 1.92777077496268,
+          "centroid_distance_A": 1.97998660586067
+        }
+      ],
+      "ligand_donors": [],
+      "donor_plane": null
+    },
+    {
+      "ion": 2,
+      "chain": "A",
+      "resi": 503,
+      "reference": [
+        -3.02523,
+        2.49246,
+        17.84321
+      ],
+      "refined": [
+        -2.8449005631847473,
+        2.6396629244425105,
+        17.38630447800797
+      ],
+      "centroid": [
+        -3.006090709131538,
+        2.627945979692222,
+        17.641433085324973
+      ],
+      "refined_error_A": 0.5127865664907222,
+      "centroid_error_A": 0.2437964036729861,
+      "donors": [
+        {
+          "chain": "A",
+          "resi": 429,
+          "resn": "CYS",
+          "atom": "SG",
+          "xyz": [
+            -4.66276,
+            1.01349,
+            18.44424
+          ],
+          "distance_A": 2.2869398380149835,
+          "refined_distance_A": 2.6586234936336375,
+          "centroid_distance_A": 2.448575135036828
+        },
+        {
+          "chain": "A",
+          "resi": 432,
+          "resn": "CYS",
+          "atom": "SG",
+          "xyz": [
+            -2.70051,
+            4.32978,
+            19.16802
+          ],
+          "distance_A": 2.2882983627359437,
+          "refined_distance_A": 2.460051740337008,
+          "centroid_distance_A": 2.3065312073603694
+        },
+        {
+          "chain": "A",
+          "resi": 445,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -3.56379,
+            3.24454,
+            15.99829
+          ],
+          "distance_A": 2.0638316322801127,
+          "refined_distance_A": 1.676085466215629,
+          "centroid_distance_A": 1.8415037018061524
+        },
+        {
+          "chain": "A",
+          "resi": 449,
+          "resn": "HIS",
+          "atom": "NE2",
+          "xyz": [
+            -1.31218,
+            1.43181,
+            17.37751
+          ],
+          "distance_A": 2.0679446837379376,
+          "refined_distance_A": 1.951465693968799,
+          "centroid_distance_A": 2.090389955819783
+        }
+      ],
+      "ligand_donors": [],
+      "donor_plane": null
+    }
+  ]
+}

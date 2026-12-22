@@ -1,0 +1,17 @@
+variant,mode,n_targets,Top1,Top5,Top10,CAD_Spearman,Mean_Top1_RMSD
+CS-PPH (Full),bound,47,40,42,43,0.4567,6.91
+CS-PPH (Full),unbound,47,4,10,11,0.1827,28.9
+w/o CW-Jury (Single-Pose CS-PPH),bound,47,39,42,42,0.4318,7.76
+w/o CW-Jury (Single-Pose CS-PPH),unbound,47,5,9,10,0.1793,27.6
+Topo+alpha_Alone,bound,47,26,38,40,0.2241,14.87
+Topo+alpha_Alone,unbound,47,2,6,7,0.1192,30.67
+Topo+cech_Alone,bound,47,27,36,39,0.2261,13.3
+Topo+cech_Alone,unbound,47,3,6,11,0.1174,30.4
+Topo+dowker_Alone,bound,47,29,38,39,0.1792,13.76
+Topo+dowker_Alone,unbound,47,1,5,9,0.1024,32.84
+Topo+ordinary_glmy_Alone,bound,47,32,38,39,0.1937,10.98
+Topo+ordinary_glmy_Alone,unbound,47,3,4,9,0.0623,30.63
+Topo+radial_lower_star_Alone,bound,47,10,23,30,0.0367,22.98
+Topo+radial_lower_star_Alone,unbound,47,3,4,6,0.0356,34.16
+Topo+rips_Alone,bound,47,30,36,39,0.2218,12.33
+Topo+rips_Alone,unbound,47,4,5,8,0.0954,32.37

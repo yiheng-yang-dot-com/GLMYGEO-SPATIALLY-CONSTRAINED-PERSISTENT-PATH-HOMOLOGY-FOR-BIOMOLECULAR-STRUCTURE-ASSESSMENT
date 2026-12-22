@@ -1,0 +1,17 @@
+variant,mode,n_targets,Top1,Top5,Top10,CAD_Spearman,Mean_Top1_RMSD
+CS-PPH (Full),bound,47,40,42,43,0.4567,6.91
+CS-PPH (Full),unbound,47,4,10,11,0.1827,28.9
+w/o Basin Diversification,bound,47,40,41,42,0.4567,6.91
+w/o Basin Diversification,unbound,47,4,7,9,0.1827,28.9
+w/o CW-Jury (Single-Pose CS-PPH),bound,47,39,42,42,0.4318,7.76
+w/o CW-Jury (Single-Pose CS-PPH),unbound,47,5,9,10,0.1793,27.6
+CS-PPH Only (No Trad/Phys),bound,47,32,38,41,0.4114,10.41
+CS-PPH Only (No Trad/Phys),unbound,47,5,10,13,0.1798,27.76
+Pairwise Contact Jury Replacement,bound,47,40,41,42,0.5602,6.78
+Pairwise Contact Jury Replacement,unbound,47,3,6,10,0.1485,28.39
+Pairwise Filtration Only (No CW),bound,47,37,41,42,0.5809,7.77
+Pairwise Filtration Only (No CW),unbound,47,6,6,8,0.2123,28.35
+Traditional + Physics Only (No CS-PPH),bound,47,40,42,42,0.4424,6.36
+Traditional + Physics Only (No CS-PPH),unbound,47,5,6,8,0.2229,26.54
+w/o CW-PW Diff & Gap Blocks,bound,47,39,42,42,0.4622,7.16
+w/o CW-PW Diff & Gap Blocks,unbound,47,5,8,8,0.1989,27.33

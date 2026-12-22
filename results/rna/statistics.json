@@ -1,0 +1,74 @@
+{
+  "predictions_CASP16.csv": {
+    "n_models": 6680,
+    "n_targets": 42,
+    "label_range": [
+      0.26275239,
+      99.464542
+    ],
+    "rho_pooled": 0.834,
+    "rho_target_mean": 0.7015,
+    "rho_target_CI95": [
+      0.6532,
+      0.7468
+    ],
+    "auc_lddt75": 0.9078,
+    "top1_mean_lddt": 59.39,
+    "oracle_top1_mean_lddt": 66.17,
+    "n_targets_rho_ge_0.5": 38
+  },
+  "predictions_CASP15.csv": {
+    "n_models": 1623,
+    "n_targets": 12,
+    "label_range": [
+      1.4827825,
+      89.280638
+    ],
+    "rho_pooled": 0.8621,
+    "rho_target_mean": 0.7822,
+    "rho_target_CI95": [
+      0.7081,
+      0.8519
+    ],
+    "auc_lddt75": 0.9681,
+    "top1_mean_lddt": 68.97,
+    "oracle_top1_mean_lddt": 73.3,
+    "n_targets_rho_ge_0.5": 12
+  },
+  "no_consensus_CASP16.csv": {
+    "n_models": 6680,
+    "n_targets": 42,
+    "label_range": [
+      0.26275239,
+      99.464542
+    ],
+    "rho_pooled": 0.5499,
+    "rho_target_mean": 0.5624,
+    "rho_target_CI95": [
+      0.5132,
+      0.6094
+    ],
+    "auc_lddt75": 0.7392,
+    "top1_mean_lddt": 57.57,
+    "oracle_top1_mean_lddt": 66.17,
+    "n_targets_rho_ge_0.5": 26
+  },
+  "no_consensus_CASP15.csv": {
+    "n_models": 1623,
+    "n_targets": 12,
+    "label_range": [
+      1.4827825,
+      89.280638
+    ],
+    "rho_pooled": 0.6736,
+    "rho_target_mean": 0.6158,
+    "rho_target_CI95": [
+      0.4966,
+      0.7231
+    ],
+    "auc_lddt75": 0.8545,
+    "top1_mean_lddt": 64.82,
+    "oracle_top1_mean_lddt": 73.3,
+    "n_targets_rho_ge_0.5": 9
+  }
+}

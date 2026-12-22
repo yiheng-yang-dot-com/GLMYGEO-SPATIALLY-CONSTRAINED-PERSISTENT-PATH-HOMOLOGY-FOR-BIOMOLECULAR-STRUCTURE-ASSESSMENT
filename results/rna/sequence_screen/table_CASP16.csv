@@ -1,0 +1,3 @@
+task,variant,n_targets,n_models,rho_global_pooled,rho_global_mean_target_abs,rho_global_mean_target_signed,auc_lddt75,mean_top1_lddt,top5_success_pct,top10_success_pct
+CASP16,CS-PPH (full),42,6680,0.8219,0.6978,0.6978,0.8972,59.37,16.7,31.0
+CASP16,CS-PPH Single-Model (No Pool Consensus),42,6680,0.5082,0.5379,0.5379,0.7242,56.92,7.1,19.0

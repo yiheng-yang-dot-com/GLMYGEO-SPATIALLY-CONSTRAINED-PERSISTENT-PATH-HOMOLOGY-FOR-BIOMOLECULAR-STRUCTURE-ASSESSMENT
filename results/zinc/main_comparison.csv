@@ -1,0 +1,23 @@
+benchmark,method,TP,FP,Precision,Recall,F1,PR_AUC,Error_A
+Metal3D_59struct_189sites_5A,BioMetAll (published),75,134,0.359,0.397,0.377,,2.8
+Metal3D_MIB_57struct_172sites_5A,MIB (published),78,180,0.302,0.453,0.363,,1.13
+Metal3D_59struct_189sites_5A,Metal1D (published),78,47,0.624,0.413,0.497,,2.07
+Metal3D_59struct_189sites_5A,Metal3D (published voxels),85,9,0.904,0.45,0.601,,0.71
+Metal3D_59struct_189sites_5A,Metal3D (grid points 0.75),88,9,0.9072,0.4656,0.6154,,0.739
+Metal3D_59struct_189sites_5A,Metal3D (grid points 0.50),108,32,0.7714,0.5714,0.6565,,0.730
+Metal3D_59struct_189sites_5A,GLMYgeo,93,9,0.9118,0.4921,0.6392,,0.503
+ZincSight_86sites_3plusLig_2A,Metal3D (published),,,,,,0.8,
+ZincSight_86sites_3plusLig_2A,Metal3D+ (published),,,,,,,0.47
+ZincSight_86sites_3plusLig_2A,ZincSight (published),,,,,,0.86,0.22
+ZincSight_86sites_3plusLig_2A,GLMYgeo,79,10,0.8876,0.9186,0.9029,0.9325,0.342
+ZincSight_86sites_3plusLig_5A,Metal3D (published),,,,,,0.83,
+ZincSight_86sites_3plusLig_5A,ZincSight (published),,,,,,0.9,
+ZincSight_86sites_3plusLig_5A,GLMYgeo,79,10,0.8876,0.9186,0.9029,0.9372,0.342
+Holdout32_86sites_1A_1to1,BioMetAll (official program),48,968,0.0472,0.5581,0.0871,,0.579
+Holdout32_86sites_1A_1to1,Metal1D (project ion training fold),29,33,0.4677,0.3372,0.3919,,0.499
+Holdout32_86sites_1A_1to1,Voxel CNN (project ion training fold),52,30,0.6341,0.6047,0.619,,0.334
+Holdout32_86sites_1A_1to1,PinMyMetal (released model),46,0,1.0,0.5349,0.697,,0.103
+Holdout32_86sites_1A_1to1,AllMetal3D (released model),63,26,0.7079,0.7326,0.72,,0.379
+Holdout32_86sites_1A_1to1,ZincSight (released model),64,11,0.8533,0.7442,0.795,,0.065
+Holdout32_86sites_1A_1to1,Metal3D (released model),69,12,0.8519,0.8023,0.8263,,0.226
+Holdout32_86sites_1A_1to1,GLMYgeo,69,11,0.8625,0.8023,0.8313,,0.276

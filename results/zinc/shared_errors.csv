@@ -1,0 +1,2 @@
+pairs,refined_q75_A,centroid_q75_A,refined_q90_A,centroid_q90_A,median_delta_A,refined_above_half,centroid_above_half,moved_inside_half,moved_outside_half,omit_structure_min_A,omit_structure_max_A
+64,0.3399482554,0.7432290626,0.4358627063,0.8299765424,-0.06297760784,5,21,19,3,-0.1546121125,-0.1043035048

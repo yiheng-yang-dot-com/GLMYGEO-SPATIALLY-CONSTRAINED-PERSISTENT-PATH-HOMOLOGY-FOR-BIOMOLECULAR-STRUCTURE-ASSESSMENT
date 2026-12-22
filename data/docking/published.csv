@@ -1,0 +1,5 @@
+mode,method,Top1,Top5,Top10,Top1_pct,Top10_pct,source
+bound,FTDMP (published),39.0,,44.0,83.0,93.6,FTDMP paper
+unbound,HDOCK (as quoted in the FTDMP paper),,,,4.3,8.7,FTDMP paper
+unbound,pyDockDNA (as quoted in the FTDMP paper),,,,6.0,16.4,FTDMP paper
+unbound,FTDMP (published),4.0,,6.0,8.5,12.8,FTDMP paper

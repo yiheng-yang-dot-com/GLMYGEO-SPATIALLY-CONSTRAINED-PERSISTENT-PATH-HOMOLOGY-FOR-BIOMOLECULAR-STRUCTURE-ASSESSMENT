@@ -1,0 +1,72 @@
+[
+  {
+    "structure": "3L0U_experimental",
+    "mode": "sparse",
+    "raw_events": 2588,
+    "events": 296,
+    "patches": 202,
+    "edges": 494,
+    "mapped_patches": {
+      "108": [],
+      "109": [
+        106
+      ],
+      "112": [
+        108
+      ],
+      "113": [
+        109
+      ]
+    },
+    "status": "target_patch_missing_or_ambiguous"
+  },
+  {
+    "structure": "3L0U_experimental",
+    "mode": "all_events",
+    "raw_events": 2588,
+    "events": 2588,
+    "patches": 1765,
+    "edges": 18894,
+    "mapped_patches": {
+      "108": [
+        913
+      ],
+      "109": [
+        914
+      ],
+      "112": [
+        930
+      ],
+      "113": [
+        931
+      ]
+    },
+    "status": "filled",
+    "paths": [
+      [
+        914,
+        930,
+        913
+      ],
+      [
+        914,
+        931,
+        913
+      ]
+    ],
+    "cycle_birth": 0.6962391488490572,
+    "shortcut_present": false,
+    "local_common": 0.9259427533075749,
+    "local_pairwise": 0.6962391488490575,
+    "common": {
+      "first_fill": 0.9259427533075744,
+      "without_either_local_path": true,
+      "active_two_paths": 19718
+    },
+    "pairwise": {
+      "first_fill": 0.6962391488490572,
+      "without_either_local_path": true,
+      "active_two_paths": 8440
+    }
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "split": "ion_train",
+    "id": "1af0",
+    "candidates": 17,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "ion_train",
+    "id": "4lev",
+    "candidates": 31,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "ion_train",
+    "id": "8tjg",
+    "candidates": 9,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_train",
+    "id": "1A5T",
+    "candidates": 24,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_train",
+    "id": "4A6D",
+    "candidates": 18,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_train",
+    "id": "4ODR",
+    "candidates": 9,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "ion_val",
+    "id": "1dce",
+    "candidates": 82,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "ion_val",
+    "id": "3u43",
+    "candidates": 14,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "ion_val",
+    "id": "8sbm",
+    "candidates": 54,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_val",
+    "id": "1IT7",
+    "candidates": 29,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_val",
+    "id": "3HFT",
+    "candidates": 108,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "m3d_val",
+    "id": "6TWM",
+    "candidates": 13,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "test59",
+    "id": "1AOL",
+    "candidates": 2,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "test59",
+    "id": "4AO7",
+    "candidates": 4,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "test59",
+    "id": "7CV0",
+    "candidates": 18,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "holdout32",
+    "id": "12is",
+    "candidates": 2,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "holdout32",
+    "id": "9g0l",
+    "candidates": 23,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  },
+  {
+    "split": "holdout32",
+    "id": "9zsc",
+    "candidates": 14,
+    "identical": {
+      "pts": true,
+      "feats": true,
+      "motifs": true,
+      "tr_all": true,
+      "tr_2": true,
+      "tr_3": true
+    }
+  }
+]
