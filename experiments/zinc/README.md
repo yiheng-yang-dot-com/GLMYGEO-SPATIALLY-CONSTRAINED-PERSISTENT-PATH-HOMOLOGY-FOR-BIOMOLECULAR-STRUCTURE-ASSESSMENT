@@ -1,24 +1,15 @@
-# Zinc site detection
-
-Run from the repository root. The first three commands require the archived results, NumPy and SciPy. The split reconstruction uses the Python standard library.
-
-```sh
-python experiments/zinc/study_splits.py
-python experiments/zinc/evaluate_site_detection.py
-python experiments/zinc/evaluate_site_detection.py --paired
-```
+# Zinc-site detection and localization
 
 ## Reproduce the comparisons
 
-The following commands use deposited predictions and candidate scores. They need the repository dependencies and no model fitting. Each table writer accepts `--output DIRECTORY` and defaults to `results/zinc`.
+Run from the repository root. The split check verifies the structure lists. The second command writes results to `work/replay/zinc/`, leaving the deposited tables intact.
 
 ```sh
-python experiments/zinc/holdout_uncertainty.py
-python experiments/zinc/fixed_coordinates.py
-python experiments/zinc/metal3d_comparison.py
-python experiments/zinc/merging_sensitivity.py
-python experiments/zinc/validation_sensitivity.py
+python experiments/zinc/study_splits.py
+python reproduce.py zinc
 ```
+
+For separate holdout counts by method, run `python experiments/zinc/evaluate_site_detection.py`. The comparators include [BioMetAll](https://doi.org/10.1021/acs.jcim.0c00827), [Metal1D and Metal3D](https://doi.org/10.1038/s41467-023-37870-6), [PinMyMetal](https://doi.org/10.1038/s41467-025-57637-5), [AllMetal3D](https://doi.org/10.1101/2025.02.05.636627) and [ZincSight](https://doi.org/10.1002/pro.70350). The [MIB](https://doi.org/10.1021/acs.jcim.6b00407) row is a published comparison on 57 structures.
 
 | Output | Estimand and sample |
 | --- | --- |
@@ -47,7 +38,7 @@ At 1 Å refinement recovers all 64 ions matched by the centroid and five more ac
 The point archive `metal3d_probes.json` derives from the [Metal3D data release](https://doi.org/10.5281/zenodo.7594085) by S. L. Dürr, A. Levy and U. Rothlisberger (MIT license). Download `supporting_data.zip` to regenerate the coordinates.
 
 ```sh
-python experiments/zinc/metal3d_comparison.py --source supporting_data.zip
+python experiments/zinc/metal3d_comparison.py --source supporting_data.zip --output work/grids
 ```
 
 The extractor reads the released voxel maps and follows [find_unique_sites](https://github.com/lcbc-epfl/metal-site-prediction/blob/main/Metal3D/utils/helpers.py). It clusters voxels above each cutoff by complete linkage at 7 Å and computes a probability-weighted center. A singleton retains its coordinate. The 0.75 comparison and the 0.10, 0.25, 0.50 and 0.90 checks use no reference coordinates during extraction. The program also reads the Metal1D XYZ files and BioMetAll probes. The release lacks BioMetAll probe files for 1JCC, 2HBA, 4U4T and 5ZIY. Those four structures contribute zero predictions. The extraction checks every reference against the released PDB files.
@@ -72,6 +63,8 @@ To rebuild from coordinates, follow `data/README.md`, using lowercase IDs for io
 
 ## Data and model
 
+The [candidate generator](zinc_pipeline.py) considers histidine ring flips following [Mechtinger et al.](https://doi.org/10.1002/pro.70350). See the [data guide](../../data/README.md) for coordinate sources and the archived split.
+
 `study_splits.json` lists the final 741 unique PDB entries. The archived MMseqs2 columns are query, target, identity, query coverage and target coverage. The chain screen removed 14 training entries at identity ≥0.30 and coverage ≥0.50 on either side. Enforcing unique PDB IDs across sources removed another 19 training records. Test and validation take priority, followed by Metal3D training and ion training. The final training set has 389 Metal3D and 191 ion structures. Both site-level evaluations use 70 validation structures. The separate holdout uses the 44 ion validation structures.
 
 The model averages LightGBM and histogram gradient boosting over three seeds for each of two label definitions. The two-residue definition uses positive/negative radii of 1.55/4.50 Å. The three-residue definition uses 1.25/4.00 Å. The second classifier contributes 0.50 for the 189 sites, 1.00 for the three-residue subset and 0.70 for the holdout. The first weight follows the earlier precision-constrained calibration. The other two are fixed design settings. Each validation search considers complete-linkage radii 2.5 and 3 Å, thresholds 0.10–0.90 by 0.02 and 0.91–0.99 by 0.005. The all-site precision constraint (≥0.935) selects the same point as unconstrained validation F1 for the complete model.
@@ -81,4 +74,4 @@ The model averages LightGBM and histogram gradient boosting over three seeds for
 * The 189- and 86-site scores count recovered references and clustered false positives. Error is the mean distance to the nearest prediction among recovered sites. The low-cutoff ranking and clustered-threshold PR integrals are reported separately. Published results are literature references. The MIB denominator covers 57 structures and 172 sites.
 * Holdout scores use a maximum-cardinality assignment within 1 Å, minimizing total distance among tied assignments. Error in the table is the median over matched pairs. The paired report uses the intersection of reference sites matched by GLMYgeo and Metal3D.
 * The holdout archive supplies scored probes for BioMetAll and the four released models. Thresholds maximize validation F1. The Metal1D map uses 211 readable legacy PDBs in the 213-entry ion training fold. Two entries (7Z6T, 7QC8) lacked a legacy file. The voxel CNN uses the 213-entry fold. Their selected predictions are archived at 0.75 and 0.60 (epoch 4), respectively. These two rows replay the final assignments.
-* The centroid ablation also removes the vote features and replaces clustering with suppression at 1.5 Å. Its effect measures the combined change. The descriptor table compares five filtrations and one edge and two-step distance summary on common candidates. These are descriptor substitutions, with eight values per control.
+* The centroid ablation also removes the vote features and replaces clustering with suppression at 1.5 Å. Its effect measures the combined change. The [five filtrations](../../cspph/topological_controls.py) use the four nearest N, O or S atoms. The edge and two-step distance summary uses up to eight such atoms. Each control supplies eight features.

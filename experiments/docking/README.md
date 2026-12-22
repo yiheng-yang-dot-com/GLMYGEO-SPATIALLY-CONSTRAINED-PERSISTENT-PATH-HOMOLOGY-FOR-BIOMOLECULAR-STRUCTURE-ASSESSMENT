@@ -1,22 +1,17 @@
 # Protein–DNA pose ranking
 
-We evaluate 47 targets in both bound and unbound form. Each target and condition has 200 relaxed poses in the [FTDMP release](https://doi.org/10.5281/zenodo.12804208). The two forms of a target belong to the same outer fold. All joins use structure IDs. We use the released pose order for the FTDMP comparison and the accompanying ligand RMSD and CAD files as reference annotations. Published success rates from separate pools do not enter the paired tests.
+Each of the 47 [benchmark targets](https://doi.org/10.1093/nar/gkn386) has 200 relaxed poses in each condition in the [FTDMP release](https://doi.org/10.5281/zenodo.12804208). Bound and unbound forms stay in the same outer fold. We use the [FTDMP](https://doi.org/10.1002/prot.26792) order of the released poses for paired comparisons. The published HDOCK and pyDockDNA values in [published.csv](../../data/docking/published.csv) are quoted from that paper.
 
-## Replay the deposited rankings
+## Reproduce the rankings
 
-Run these commands from the repository root without training. The first checks all 94 pose lists, validation targets, selected radii and success curves. The second replays the paired comparisons. The third verifies retrieval across list lengths and ligand RMSD tolerances.
-
-```sh
-python experiments/docking/replay_rankings.py
-python experiments/docking/paired_docking.py
-python experiments/docking/budget_sensitivity.py
-```
+Run `python reproduce.py docking` from the repository root to check all 94 pose lists and write paired and sensitivity analyses to `work/replay/docking/`. Table 3 uses `descriptors_rank` in `comparison_ranks.parquet` for direct scoring and `final_rank` in `predictions.csv` for composite scoring.
 
 ## Refit on Linux
 
-Install the dependencies in the [repository instructions](../../README.md) and run from the repository root. Use a fresh work directory. The archive supplies the feature table and target maps in `docking/data/`, descriptors and contact tables in `docking/inputs/`, and interaction scores and similarity matrices in `docking/pools/`. The three training scripts use Linux fork workers to share the input tables.
+Install [Git LFS](https://git-lfs.com/) and the [Python dependencies](../../README.md). Work in a Git clone with a fresh output directory. The LFS file is required only for refitting. The archive supplies the feature table and target maps in `docking/data/`, descriptors and contact tables in `docking/inputs/`, and interaction scores and similarity matrices in `docking/pools/`. The three training scripts use Linux fork workers to share the input tables.
 
 ```sh
+git lfs pull --include="results/docking/inputs/Protein_DNA_ranking_inputs.tar.gz"
 export CSW_WORK="$PWD/work"
 unset CSW_CORRECTIONS CSW_REUSE_CONTROLS TARGET_START TARGET_STOP
 mkdir -p "$CSW_WORK"
@@ -31,6 +26,10 @@ python experiments/docking/paired_docking.py --work "$CSW_WORK/docking" --output
 After extraction, the first three Python commands can run concurrently if memory permits. Each worker uses four LightGBM threads. Set `NPROC` to control the number of workers. To distribute targets, set `TARGET_START` and `TARGET_STOP` for the ranker and pass the same indices to the other two fits. Use disjoint half-open ranges in sorted target order. Run the final two commands in sequence after all 47 folds finish.
 
 The ranker writes one selection record per fold in `$CSW_WORK/docking/results`. The statistics script checks them and creates `selection_folds.json`, the consolidated record used for replay. The fixed-budget comparison and feature scripts write independent folds to `abl_folds/` and `matched_folds/`. The final command uses both to produce the tables in `paired/`.
+
+## Training labels and consensus
+
+Both direct and composite models use the released ligand RMSD and [CAD-score](https://doi.org/10.1002/prot.24172) labels. The regression target is `-log(max(RMSD, 0.3)) + 2.5 * CAD`, with missing CAD values set to zero. These labels enter the fit on training targets only. The composite method also uses a similarity vote related to [VoroIF-jury](https://doi.org/10.1002/prot.26569). The local implementation in [docking_ranker.py](docking_ranker.py) combines the maximum support and the mean of the three strongest support values with weights 0.55 and 0.45.
 
 ## Nested ranking
 

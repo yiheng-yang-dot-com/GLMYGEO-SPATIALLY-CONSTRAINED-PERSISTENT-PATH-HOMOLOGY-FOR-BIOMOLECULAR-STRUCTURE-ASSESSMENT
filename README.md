@@ -1,52 +1,40 @@
 # GLMYgeo
 
-**How Spatial Overlap of Molecular Contacts Shapes Persistent Path Homology**
+**Spatially Constrained Persistent Path Homology for Biomolecular Structure Assessment**
 
-GLMYgeo asks how long a molecular cycle remains open when every path used to fill it must have a common point of support. This repository contains the path-homology engine, the five experiments in the paper, and the measurements behind every panel. The zinc experiment tests the position of a shared coordination center. It uses a shell fit and local geometric features.
+GLMYgeo keeps the birth of each contact fixed and requires a common point of support for the contacts along a directed path. The [implementation](cspph/core.py) computes path births and persistence. The [3L0U example](experiments/features/README.md) starts from a PDB file and produces structure and vertex features.
 
-## Start here
+## Reproduce the paper
 
-Use Python 3.11. From the extracted repository root, install the numerical packages and replay the deposited scores.
+Use Python 3.11 in a fresh environment. Run these commands from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt
 python reproduce.py check
-python reproduce.py all
+python reproduce.py tables
 ```
 
-The check command runs the algebra and prediction checks. The second also recomputes the cycle tests, the 3L0U comparison, and the three paired evaluations. Results go to `work/replay/`. Use `--out DIRECTORY` to choose another destination. These commands use the supplied inputs and start no training. Computing all five versions of the 3L0U contact graph takes longer than replaying the prediction tables.
+`check` tests the path calculations against explicit boundary spaces and checks the deposited predictions. `tables` rebuilds Tables 1–3 from per-model scores, zinc coordinates and pose ranks. It prints the tables and writes CSV files to `work/replay/tables/`. Both commands work without the large docking archive.
 
-| Scientific question | Command | Evidence |
-|---|---|---|
-| Which fillings need a common point? | `python reproduce.py geometry` | [Angle sweep](results/separation/rhombus.csv), [filtration](results/filtration/README.md) and [eight graphs](results/separation/path_chain_mechanism.json) |
-| Which atoms account for the delay in 3L0U? | Same geometry command | [Oxygen choices and graph fillings](results/separation/junction.json) |
-| Does the filtration change within-target RNA ranking? | `python reproduce.py rna` | [Matched fits](results/rna/matched_means.csv) and [paired differences](results/rna/matched_differences.csv) |
-| Does refinement move a predicted ion closer? | `python reproduce.py zinc` | [Identical clusters](results/zinc/fixed_coordinates.csv) and [holdout](results/zinc/holdout_paired.csv) |
-| How many poses must be inspected? | `python reproduce.py docking` | [First acceptable ranks](results/docking/first_hits.csv) and [paired comparisons](results/docking/paired_effects.csv) |
+| Command | Analysis |
+|---|---|
+| `python reproduce.py geometry` | Directed diamonds, eight patch graphs, the 3L0U junction and the [molecular filtration](results/filtration/README.md) |
+| `python reproduce.py rna` | Matched RNA fits, target-level comparisons and alternative references |
+| `python reproduce.py zinc` | Site recovery, one-to-one matching and localization with fixed clusters |
+| `python reproduce.py docking` | First acceptable poses, paired tests and shortlist sensitivity |
 
-## Read the results
+`python reproduce.py all` runs the checks, tables and four analyses from archived inputs. Use `--out DIRECTORY` to change the default output root, `work/replay/`. [Figure sources and rendering instructions](figures/README.md) are separate.
 
-* **RNA.** The 17-variable comparison changes the filtration and uses CASP examples in both fits. The complete predictor adds statistical potentials and structural consensus. `external_targets.csv` reports RNArank coverage for all 42 CASP16 targets. It scores the 15 complete pools only.
-* **Zinc.** The fixed-coordinate experiment holds scores, cluster assignments and weights constant. The 5 Å site test clusters false positives. The 1 Å holdout assigns each prediction to at most one ion. The three-residue subset overlaps the 59-structure collection.
-* **Docking.** In the tables, `descriptors` is the direct ranker and `full` is the composite procedure. Each is evaluated on both bound and unbound poses. `ftdmp` is the released order of those same poses. In `paired_effects.csv`, Holm adjustment is given within each method pair and across all 120 comparisons.
-* **Published values.** Entries labeled as published in the task comparison tables are literature context. The paired analyses use individual predictions and common reference labels. CS-PPH identifies the underlying spatial path representation in the data files.
+## Reading the tables
 
-## Ablations and sensitivity
-
-* [RNA](results/rna/h1_sensitivity.csv) compares 17 inputs per fit on the same models. The [target measurements](results/rna/h1_persistence_targets.csv) and [partial rank correlations](results/rna/h1_persistence_summary.csv) examine the dependence on interval count. Removing cross-edition hits here restricts test targets after prediction. The separate training exclusion is documented in the RNA protocol.
-* [Zinc](results/zinc/fixed_tolerances.csv) varies the matching tolerance without moving any predictions. [Shared-ion errors](results/zinc/shared_errors.csv) fix the assignment at 1 Å. [Coordination examples](results/zinc/coordinate_examples.json) include orientations, atomic contacts and the three coordinate readouts.
-* [Docking](results/docking/budget_sensitivity.csv) varies the inspection budget. [RMSD cutoffs](results/docking/rmsd_sensitivity.csv) and [continuous errors](results/docking/top10_rmsd.csv) fix the budget at ten.
-
-## Rebuild the figures
-
-Run `python reproduce.py figures` with MATLAB on the path. This command updates `figures/kernel.csv` and writes to [figures/plots](figures/plots) independently of `--out`. The [figure guide](figures/README.md) lists the source of each panel and the commands for regenerating the molecular views in PyMOL.
+- **RNA.** Table 1 uses 17 features per filtration. The complete predictor in the supplement adds statistical potentials and consensus. The paired RNArank comparison covers the 15 CASP16 targets with complete external predictions.
+- **Zinc.** The 86-site ZincSight subset is drawn from the 189-site Metal3D benchmark. The independent holdout also has 86 ions, in 32 different structures. Only the holdout uses one-to-one assignment in Table 2.
+- **Docking.** In Table 3, `descriptors` is the direct model and `full` is the composite ranker. Their unbound Top-10 counts are 15 and 11 of 47. The released FTDMP order recovers 6 on the same poses.
 
 ## Refit the models
 
-Use a Linux compute node and follow the instructions for [RNA](experiments/rna/README.md), [zinc](experiments/zinc/README.md), or [docking](experiments/docking/README.md). These are separate from the replay commands. Use a fresh `CSW_WORK` directory and the inputs supplied with the article. The 372 MB docking input archive ships in the full reproducibility ZIP under `results/docking/inputs/`. It is excluded from the Git source distribution. Leave `CSW_CORRECTIONS` unset when using the packaged inputs.
+Follow the Linux instructions for [RNA](experiments/rna/README.md), [zinc](experiments/zinc/README.md) or [docking](experiments/docking/README.md). Use a fresh `CSW_WORK` directory and leave `CSW_CORRECTIONS` unset for these inputs. The 372 MB docking archive is tracked by Git LFS and needed only for refitting. To skip it when cloning, set `GIT_LFS_SKIP_SMUDGE=1` for the clone command.
 
-* [Data and external sources](data/README.md) lists coordinate collections, split identifiers and dependencies for rebuilding features.
-* [Feature extraction](experiments/features/README.md) describes the direct calculation from coordinates and the equivalent use of cached path events.
-* [Core implementation](cspph/core.py) computes atomic supports and persistent path homology. [Independent checks](tests/check_filtration.py) compare these calculations with explicit boundary spaces.
+The [data guide](data/README.md) lists the original sources and comparison methods. The RNA and docking refits use archived features, including the alternative topology tables. Coordinate extraction covers the GLMYgeo descriptors. Earlier files use the name CS-PPH for this representation.
 
 The cluster fits used Python 3.11.5, NumPy 1.24.3, SciPy 1.11.1, pandas 2.0.3, PyArrow 11.0.0, scikit-learn 1.3.0, LightGBM 4.7.0, gemmi 0.7.1, Numba 0.57.1 and Biopython 1.88. PyMOL and MATLAB are separate figure tools. Model fits may differ across numerical libraries.

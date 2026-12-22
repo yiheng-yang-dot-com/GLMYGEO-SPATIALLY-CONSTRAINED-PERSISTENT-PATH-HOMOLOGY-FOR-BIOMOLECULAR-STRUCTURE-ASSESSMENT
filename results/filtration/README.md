@@ -11,8 +11,9 @@ tables describe coordinates and contain no training labels or fitted scores.
 | decoy | 1,502 | rsRNASP training decoys |
 | pd | 18,800 | FTDMP bound and unbound docking candidates |
 
-To apply the tables to the original feature inputs, run the rankers from the
-repository root after setting the following variable.
+The supplied refit archives already contain these fields. Leave `CSW_CORRECTIONS`
+unset for those archives. Only for earlier feature tables, set this variable
+from the repository root before running the rankers.
 
 ```sh
 export CSW_CORRECTIONS="$PWD/results/filtration"

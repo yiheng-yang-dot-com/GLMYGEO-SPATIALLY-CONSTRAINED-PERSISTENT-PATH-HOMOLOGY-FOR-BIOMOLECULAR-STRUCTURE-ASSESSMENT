@@ -4,6 +4,18 @@ For a new data set, use `compute_cspph_features.py`. The optional incremental
 route below is for existing feature tables produced by the original contact
 and witness pipeline. Both routes use the same early filling columns.
 
+From the repository root on Linux, extract features for the included tRNA structure:
+
+```sh
+mkdir -p work
+printf '3L0U\tdata/trna_3l0u/3L0U.pdb\n' > work/3l0u.tsv
+python experiments/features/compute_cspph_features.py work/3l0u.tsv work/features all --workers 1
+```
+
+This writes `work/features/3L0U.parquet` and `work/features/per_vertex/3L0U.npz`.
+Reruns skip structures with both outputs. If any structure fails, the command
+exits with a nonzero status and keeps the successful outputs.
+
 ## Geometric inputs and algebra
 
 The input manifest is a tab-separated file with no header, one structure ID

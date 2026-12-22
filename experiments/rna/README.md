@@ -1,5 +1,7 @@
 # RNA quality ranking
 
+Run `python reproduce.py rna` for the archived score analyses. See [data sources](../../data/README.md) for the benchmark, statistical potentials and topology controls. The comparison with [lociPARSE](https://doi.org/10.1021/acs.jcim.4c01621) and [RNA3DCNN](https://doi.org/10.1371/journal.pcbi.1006514) uses values reported in [RNArank](https://doi.org/10.1038/s42003-026-09582-2), Supplementary Tables 4 and 5.
+
 ## Reproduce the paired comparisons
 
 From the repository root, use `python experiments/rna/paired_ranking.py --out work/rna/comparisons`. The program reads the archived predictions and energies directly, without fitting models. For a refit, supply `--predictions "$CSW_WORK/rna/results"` after running the statistics script. The accompanying `target_ranking.csv` includes the signed and absolute correlations for every target. The file `paired_ranking.csv` reports the full score minus each alternative for mean absolute within-target Spearman correlation and the selected model's mean lDDT.
@@ -72,7 +74,7 @@ The sequence screen drops R1138, R1149 and R1156 from CASP15 training. All 6,680
 
 The `rna_features.py` step above reuses complete caches without accessing raw coordinates. It checks 9,805 structure IDs and pool assignments, 17 physics columns, 89 similarity matrices with ordered IDs, and three finite energy scores for each of 1,502 decoys. The files are `rna_physics_all.parquet`, `rna_pool_lddt_matrices.pkl` and `decoy_potentials.parquet` under `$CSW_WORK/rna/`. If either physics file is absent, the script recomputes both. Missing decoy energies trigger rescoring. An inconsistent cache raises an error. Explicit rebuild options replace the corresponding files in the work directory.
 
-For a coordinate rebuild, first unpack the input archive as above. Place the [RNArank benchmark](https://yanglab.qd.sdu.edu.cn/RNArank/benchmark/) archives in `$CSW_DATA/rna/` and extract the rsRNASP training set so its directory is `$CSW_DATA/rna/rsrnasp_training_decoys/Training_decoy_set/`. The following example uses the repository's default public data directory.
+For a coordinate rebuild, first unpack the input archive as above. Place the [RNArank benchmark](https://yanglab.qd.sdu.edu.cn/RNArank/benchmark/) archives in `$CSW_DATA/rna/` and extract the [rsRNASP training set](https://github.com/Tan-group/rsRNASP) so its directory is `$CSW_DATA/rna/rsrnasp_training_decoys/Training_decoy_set/`. The following example uses the repository's default public data directory.
 
 ```sh
 export CSW_DATA="$PWD/public_data"

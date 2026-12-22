@@ -18,6 +18,27 @@ def grouped_delta(deltas, groups, draws=10000):
     return np.quantile(boot, [0.025, 0.975])
 
 
+def target_metrics(scores, edition, predictors):
+    """Score each target once, averaging lDDT over all joint leaders."""
+    for target, group in scores.groupby("target_id"):
+        y = group.label_local_lddt
+        for model in predictors:
+            x = group[model]
+            rho = spearmanr(y, x).statistic if x.nunique() > 1 else 0.0
+            yield dict(
+                edition=edition,
+                target=target,
+                model=model,
+                rho=rho,
+                absolute=abs(rho),
+                first=y[x == x.max()].mean(),
+                leaders=(x == x.max()).sum(),
+                first_min=y[x == x.max()].min(),
+                first_max=y[x == x.max()].max(),
+                n=len(group),
+            )
+
+
 def summarize(root, out):
     out.mkdir(exist_ok=True, parents=True)
     summary, paired, targets = [], [], []
@@ -34,25 +55,7 @@ def summarize(root, out):
         )
         if not np.isfinite(scores[predictors]).all().all() or not scores.structure_id.is_unique:
             raise ValueError("Incomplete matched scores")
-        for target, group in scores.groupby("target_id"):
-            y = group.label_local_lddt
-            for model in predictors:
-                x = group[model]
-                rho = spearmanr(y, x).statistic if x.nunique() > 1 else 0.0
-                targets.append(
-                    dict(
-                        edition=edition,
-                        target=target,
-                        model=model,
-                        rho=rho,
-                        absolute=abs(rho),
-                        first=y[x == x.max()].mean(),
-                        leaders=(x == x.max()).sum(),
-                        first_min=y[x == x.max()].min(),
-                        first_max=y[x == x.max()].max(),
-                        n=len(group),
-                    )
-                )
+        targets.extend(target_metrics(scores, edition, predictors))
         part = pd.DataFrame([r for r in targets if r["edition"] == edition])
         summary.append(part.groupby(["edition", "model"])[["rho", "absolute", "first"]].mean())
         table = part.pivot(index="target", columns="model", values="absolute")

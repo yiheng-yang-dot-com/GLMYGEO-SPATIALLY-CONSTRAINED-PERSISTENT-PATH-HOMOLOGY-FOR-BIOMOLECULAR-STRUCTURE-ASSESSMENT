@@ -1,6 +1,4 @@
-"""Six alternative topological descriptors used as controls (computed on the same candidate points)."""
-
-"""Persistent homology of five explicit filtered complexes over F2."""
+"""Five filtered complexes over F2 on the four nearest zinc donor atoms."""
 from itertools import combinations
 
 import numpy as np

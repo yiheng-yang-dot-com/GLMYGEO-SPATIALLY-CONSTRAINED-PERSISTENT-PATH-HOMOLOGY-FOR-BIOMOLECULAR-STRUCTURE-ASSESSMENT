@@ -1,6 +1,7 @@
 """Reproduce GLMYgeo from the distributed scores. No model fitting is started."""
 
 import argparse
+import json
 from pathlib import Path
 import subprocess
 import sys
@@ -26,6 +27,10 @@ def check(out):
     run("tests/check_comparisons.py")
 
 
+def tables(out):
+    run("experiments/main_tables.py", out)
+
+
 def geometry(out):
     run("experiments/separation/rhombus.py", "--out", out / "rhombus.csv")
     run("experiments/separation/verify_geometric_filtration.py", out / "geometry.json")
@@ -37,6 +42,9 @@ def geometry(out):
             out / f"cycles_{field}.json",
             "data/patch_graphs",
         )
+    two, large = (json.loads((out / f"cycles_{field}.json").read_text()) for field in (2, 1000003))
+    if two != large:
+        raise ValueError("The two coefficient fields disagree on the eight patch graphs")
     run("experiments/separation/junction.py", save=out / "junction.json")
     run(
         "experiments/separation/contact_sensitivity.py",
@@ -88,6 +96,7 @@ def figures(out):
 def main():
     steps = {
         "check": check,
+        "tables": tables,
         "geometry": geometry,
         "rna": rna,
         "zinc": zinc,

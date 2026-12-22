@@ -1,13 +1,11 @@
 #!/usr/bin/env python
-"""CS-PPH feature driver: parse structures -> build digraph -> features.
+"""Compute contact and path-homology features from PDB or mmCIF coordinates."""
 
-Usage: compute_cspph_features.py MANIFEST OUT_DIR [scope]
-MANIFEST: lines 'structure_id<TAB>path[.pdb|.cif[.gz]]'
-OUT_DIR: one parquet per structure + per-vertex gap npz.
-scope: 'all' | 'pd' (protein-DNA interface + first shell)
-"""
+import argparse
+import os
+import sys
+import time
 
-import os, sys, time, gzip, json
 import numpy as np
 import pandas as pd
 
@@ -122,10 +120,16 @@ def process(sid, path, scope, reduced=False):
     return sid, feats, pv
 
 
+def _complete(out_dir, sid):
+    return os.path.isfile(f"{out_dir}/{sid}.parquet") and os.path.isfile(
+        f"{out_dir}/per_vertex/{sid}.npz"
+    )
+
+
 def _one(arg):
     sid, path, out_dir, scope = arg
     op = f"{out_dir}/{sid}.parquet"
-    if os.path.exists(op):
+    if _complete(out_dir, sid):
         return None
     t0 = time.time()
     import signal
@@ -164,19 +168,39 @@ def _one(arg):
 
 
 def main():
-    manifest, out_dir = sys.argv[1], sys.argv[2]
-    scope = sys.argv[3] if len(sys.argv) > 3 else "all"
-    nproc = int(os.environ.get("NPROC", "1"))
-    nproc = int(os.environ.get("NPROC_" + scope.upper(), nproc))
-    if scope != "pd" and "NPROC_" + scope.upper() not in os.environ:
-        nproc = min(nproc, 12)  # RNA/decoy models spike ~9G each; cap pool
-    rows = [l.rstrip("\n").split("\t") for l in open(manifest) if l.strip()]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("manifest", help="headerless TSV of structure IDs and coordinate paths")
+    parser.add_argument("out_dir", help="output directory for Parquet features and per-vertex NPZ files")
+    parser.add_argument("scope", nargs="?", choices=("all", "pd"), default="all",
+                        help="all atoms (default) or protein-DNA interface and first shell")
+    parser.add_argument("--workers", type=int, help="override NPROC_ALL, NPROC_PD or NPROC (default 1)")
+    options = parser.parse_args()
+    out_dir, scope, nproc = options.out_dir, options.scope, options.workers
+    if nproc is None:
+        key = "NPROC_" + scope.upper()
+        nproc = int(os.environ.get(key, os.environ.get("NPROC", "1")))
+        if scope == "all" and key not in os.environ:
+            nproc = min(nproc, 12)  # RNA/decoy models spike ~9G each; cap pool
+    if nproc < 1:
+        parser.error("worker count must be positive")
+    rows = []
+    with open(options.manifest) as manifest:
+        for number, line in enumerate(manifest, 1):
+            if not line.strip():
+                continue
+            row = line.rstrip("\n").split("\t")
+            if len(row) < 2 or not row[0] or not row[1]:
+                parser.error(f"{options.manifest}:{number}: expected a structure ID and path separated by a tab")
+            rows.append(row)
+    if not rows:
+        parser.error("manifest contains no structures")
     rows.sort(key=lambda r: -os.path.getsize(r[1]) if os.path.exists(r[1]) else 0)
     os.makedirs(out_dir, exist_ok=True)
     os.makedirs(out_dir + "/per_vertex", exist_ok=True)
     args = [(r[0], r[1], out_dir, scope) for r in rows]
     times = []
-    work = (a for a in args if not os.path.exists(f"{out_dir}/{a[0]}.parquet"))
+    failed = 0
+    work = (a for a in args if not _complete(out_dir, a[0]))
     import multiprocessing as mp
 
     ctx = mp.get_context("fork")
@@ -185,7 +209,8 @@ def main():
             if r is None:
                 continue
             if r[1] < 0:
-                print(f"{r[0]} FAIL {r[2]}", flush=True)
+                failed += 1
+                print(f"{r[0]} FAIL {r[2]}", file=sys.stderr, flush=True)
             else:
                 times.append(r[1])
                 print(
@@ -195,10 +220,11 @@ def main():
     if times:
         t = np.array(times)
         print(
-            f"DONE n={len(t)} median={np.median(t):.1f}s p95={np.quantile(t, 0.95):.1f}s",
+            f"DONE n={len(t)} median={np.median(t):.1f}s p95={np.quantile(t, 0.95):.1f}s failed={failed}",
             flush=True,
         )
+    return int(failed > 0)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

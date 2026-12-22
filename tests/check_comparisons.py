@@ -32,7 +32,17 @@ def check_zinc():
     assert (table.delta_low <= table.delta_F1).all() and (table.delta_F1 <= table.delta_high).all()
     for row in pd.read_csv(ROOT / "zinc/metal3d_comparison.csv").itertuples():
         np.testing.assert_allclose(row.F1, 2 * row.TP / (2 * row.TP + row.FP + row.FN), atol=1e-8)
-    print("Zinc site counts and uncertainty checked")
+    ions = pd.read_csv(ROOT / "zinc/fixed_ions.csv")
+    assert not ions.duplicated(["structure", "ion"]).any()
+    row = pd.read_csv(ROOT / "zinc/fixed_coordinates.csv").query("rule == 'assignment'").iloc[0]
+    assert ions.structure.nunique() == row.structures and len(ions) == row.references
+    assert ions.groupby("structure").calls.first().sum() == row.calls
+    refined = ions.GLMYgeo_error_A.le(row.radius_A)
+    centroid = ions.centroid_error_A.le(row.radius_A)
+    assert (refined.sum(), centroid.sum(), (refined & centroid).sum()) == (
+        row.GLMYgeo_TP, row.centroid_TP, row.shared_hits
+    )
+    print(f"Zinc holdout at 1 Å: fitted={refined.sum()}, centroid={centroid.sum()}")
 
 
 def check_docking():
